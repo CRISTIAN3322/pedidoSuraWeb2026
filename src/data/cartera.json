@@ -14517,7 +14517,7 @@
     "fecha": "10/08/2026",
     "valor": 88940,
     "dias": 106,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 900466404,
@@ -14528,7 +14528,7 @@
     "fecha": "15/09/2026",
     "valor": 1827858,
     "dias": 70,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 900466404,
@@ -14539,7 +14539,7 @@
     "fecha": "15/09/2026",
     "valor": 2467617,
     "dias": 70,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901365697,
