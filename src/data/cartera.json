@@ -5939,18 +5939,7 @@
     "dias": 26,
     "habilitado": true
   },
-  {
-    "id": 901689476,
-    "cliente": "INVERSIONES DISTRIVILLA SAS",
-    "Email": "E-Mail: inversionesdistrivilla2025@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58648",
-    "fecha": "22/09/2026",
-    "valor": 940602,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
+ {
     "id": 900069557,
     "cliente": "INVERSIONES EL MERCADEO SAS",
     "Email": "E-Mail: facturaelectronica@elmercadeo.com.co",
@@ -14947,17 +14936,6 @@
     "valor": 2394783,
     "dias": 19,
     "habilitado": true
-  },
-  {
-    "id": 74439243,
-    "cliente": "WILSON ORLANDO VELANDIA GONZALEZ",
-    "Email": "E-Mail: mercatodofac2017@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58880",
-    "fecha": "30/09/2026",
-    "valor": 1586144,
-    "dias": 55,
-    "habilitado": false
   },
   {
     "id": 1002682603,
