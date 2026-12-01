@@ -15741,17 +15741,6 @@
     "habilitado": true
   },
   {
-    "id": 52224851,
-    "cliente": "RUBIELA LUNA LIZ",
-    "Email": "E-Mail: saycar_91@hotmail.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 58744",
-    "fecha": "25/09/2026",
-    "valor": 406815,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
     "id": 900600935,
     "cliente": "SANCHEZ CORDOBA SAS",
     "Email": "E-Mail: sanchez.cordoba.sas01@gmail.com",
