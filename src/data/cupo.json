@@ -4617,5 +4617,11 @@
         "nombre": "CESAR ANDRES SUAREZ DAZA",
         "cupo": 1000000,
         "Forma": "Contado"
+    },
+    {
+        "id": 80393678,
+        "nombre": "PROSPERO CUADROS",
+        "cupo": 1000000,
+        "Forma": "Contado"
     }
 ]

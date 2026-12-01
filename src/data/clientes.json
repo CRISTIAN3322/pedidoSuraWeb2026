@@ -6579,6 +6579,14 @@
             "direccion": "MANZANA F CASA 5 UBANIZACION DIVINO NIÑO EL ESPINAL",
             "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ"
         }]
+    },
+    {
+        "id": 80393678,
+        "nombre": "PROSPERO CUADROS",
+        "sucursales": [{
+            "direccion": "CR 1 11 18 ESTE Facatativá",
+            "vendedor": "YEIMY LUCELY MEDINA FRANCO"
+        }]
     }
 
 ]
