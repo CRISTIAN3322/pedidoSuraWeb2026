@@ -1621,28 +1621,6 @@
     "cliente": "BEATRIZ LUNA LIZ",
     "Email": "E-Mail: ccamiloluna@gmail.com",
     "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 58745",
-    "fecha": "25/09/2026",
-    "valor": 347690,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 38285755,
-    "cliente": "BEATRIZ LUNA LIZ",
-    "Email": "E-Mail: ccamiloluna@gmail.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 58746",
-    "fecha": "25/09/2026",
-    "valor": 164208,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 38285755,
-    "cliente": "BEATRIZ LUNA LIZ",
-    "Email": "E-Mail: ccamiloluna@gmail.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
     "fac": "SURA 59919",
     "fecha": "31/10/2026",
     "valor": 325456,
@@ -9546,28 +9524,6 @@
     "valor": 311268,
     "dias": 9,
     "habilitado": true
-  },
-  {
-    "id": 79753340,
-    "cliente": "JOSE ALIRIO TRIANA GARCIA",
-    "Email": "E-Mail: distrimerkar.sandiego@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 58077",
-    "fecha": "03/09/2026",
-    "valor": 1233233,
-    "dias": 90,
-    "habilitado": false
-  },
-  {
-    "id": 79753340,
-    "cliente": "JOSE ALIRIO TRIANA GARCIA",
-    "Email": "E-Mail: distrimerkar.sandiego@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 58079",
-    "fecha": "03/09/2026",
-    "valor": 734802,
-    "dias": 90,
-    "habilitado": false
   },
   {
     "id": 79753340,
