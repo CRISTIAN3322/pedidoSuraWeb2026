@@ -3427,7 +3427,7 @@
     "precio": 190168,
     "imagen": "../assets/toWEBP/7702307140221.webp",
     "barra": 7702307140221,
-    "invetario": -26,
+    "invetario": 0,
     "unidad": "unidad",
     "despacho": 1,
     "proveedor": "BODEGAS CASA DEL RHIN ZF SAS",
@@ -3448,7 +3448,7 @@
     "unidad": "unidad",
     "despacho": 1,
     "proveedor": "BODEGAS CASA DEL RHIN ZF SAS",
-    "activo": false
+    "activo": true
   },
   {
     "id": 204,
@@ -3499,7 +3499,7 @@
     "unidad": "unidad",
     "despacho": 1,
     "proveedor": "BODEGAS CASA DEL RHIN ZF SAS",
-    "activo": false
+    "activo": true
   },
   {
     "id": 207,

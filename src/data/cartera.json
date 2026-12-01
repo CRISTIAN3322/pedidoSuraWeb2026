@@ -16152,17 +16152,6 @@
     "cliente": "SUPERMERCADO DIANA VALLE SAS",
     "Email": "E-Mail: facturacion.dianavalle@gmail.com",
     "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59255",
-    "fecha": "15/10/2026",
-    "valor": 1970595,
-    "dias": 48,
-    "habilitado": false
-  },
-  {
-    "id": 901953432,
-    "cliente": "SUPERMERCADO DIANA VALLE SAS",
-    "Email": "E-Mail: facturacion.dianavalle@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
     "fac": "SURA 60059",
     "fecha": "09/11/2026",
     "valor": 1628471,
