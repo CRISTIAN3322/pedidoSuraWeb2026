@@ -5020,28 +5020,6 @@
     "cliente": "GLORIA DEL CARMEN RODRIGUEZ DE RODRIGUEZ",
     "Email": "E-Mail: secretariaporvenir1@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58695",
-    "fecha": "24/09/2026",
-    "valor": 2272981,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 41100646,
-    "cliente": "GLORIA DEL CARMEN RODRIGUEZ DE RODRIGUEZ",
-    "Email": "E-Mail: secretariaporvenir1@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58696",
-    "fecha": "24/09/2026",
-    "valor": 3327903,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 41100646,
-    "cliente": "GLORIA DEL CARMEN RODRIGUEZ DE RODRIGUEZ",
-    "Email": "E-Mail: secretariaporvenir1@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 59876",
     "fecha": "31/10/2026",
     "valor": 3779577,
@@ -8589,28 +8567,6 @@
     "valor": 1697392,
     "dias": 5,
     "habilitado": true
-  },
-  {
-    "id": 901438859,
-    "cliente": "INVERSIONES RODRIGUEZ & CIA SAS",
-    "Email": "E-Mail: secretariaporvenir1@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58693",
-    "fecha": "24/09/2026",
-    "valor": 1045608,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 901438859,
-    "cliente": "INVERSIONES RODRIGUEZ & CIA SAS",
-    "Email": "E-Mail: secretariaporvenir1@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58694",
-    "fecha": "24/09/2026",
-    "valor": 2298522,
-    "dias": 69,
-    "habilitado": false
   },
   {
     "id": 901438859,
