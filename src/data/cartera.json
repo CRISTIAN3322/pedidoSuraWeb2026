@@ -4481,28 +4481,6 @@
     "cliente": "GABRIEL FINO MENDIETA",
     "Email": "E-Mail: multihogar.alq@hotmail.com",
     "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59173",
-    "fecha": "09/10/2026",
-    "valor": 4836615,
-    "dias": 54,
-    "habilitado": false
-  },
-  {
-    "id": 17076451,
-    "cliente": "GABRIEL FINO MENDIETA",
-    "Email": "E-Mail: multihogar.alq@hotmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59174",
-    "fecha": "09/10/2026",
-    "valor": 2643748,
-    "dias": 54,
-    "habilitado": false
-  },
-  {
-    "id": 17076451,
-    "cliente": "GABRIEL FINO MENDIETA",
-    "Email": "E-Mail: multihogar.alq@hotmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
     "fac": "SURA 60279",
     "fecha": "12/11/2026",
     "valor": 4977790,
@@ -5552,7 +5530,7 @@
     "fecha": "25/09/2026",
     "valor": 1565672,
     "dias": 68,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 80463287,
