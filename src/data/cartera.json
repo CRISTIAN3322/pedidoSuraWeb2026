@@ -8551,39 +8551,6 @@
     "cliente": "INVERSIONES SAN JOSE HA SAS",
     "Email": "E-Mail: inversionessanjoseha@hotmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 58679",
-    "fecha": "23/09/2026",
-    "valor": 633766,
-    "dias": 70,
-    "habilitado": false
-  },
-  {
-    "id": 900786978,
-    "cliente": "INVERSIONES SAN JOSE HA SAS",
-    "Email": "E-Mail: inversionessanjoseha@hotmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 58680",
-    "fecha": "24/09/2026",
-    "valor": 2019891,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 900786978,
-    "cliente": "INVERSIONES SAN JOSE HA SAS",
-    "Email": "E-Mail: inversionessanjoseha@hotmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59837",
-    "fecha": "31/10/2026",
-    "valor": 317088,
-    "dias": 32,
-    "habilitado": true
-  },
-  {
-    "id": 900786978,
-    "cliente": "INVERSIONES SAN JOSE HA SAS",
-    "Email": "E-Mail: inversionessanjoseha@hotmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 59838",
     "fecha": "31/10/2026",
     "valor": 3882356,
@@ -14727,17 +14694,6 @@
     "valor": 3326430,
     "dias": 40,
     "habilitado": true
-  },
-  {
-    "id": 1033771045,
-    "cliente": "PAOLA ALEJANDRA GUTIERREZ NOVOA",
-    "Email": "E-Mail: gutierreznovoapaolaalejandra@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 57922",
-    "fecha": "28/08/2026",
-    "valor": 1653441,
-    "dias": 96,
-    "habilitado": false
   },
   {
     "id": 52735738,
