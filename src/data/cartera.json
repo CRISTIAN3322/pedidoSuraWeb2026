@@ -888,7 +888,7 @@
     "fecha": "23/09/2026",
     "valor": 3040212,
     "dias": 70,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -899,7 +899,7 @@
     "fecha": "23/09/2026",
     "valor": 3040212,
     "dias": 70,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -910,7 +910,7 @@
     "fecha": "24/09/2026",
     "valor": 3284915,
     "dias": 69,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -921,7 +921,7 @@
     "fecha": "24/09/2026",
     "valor": 296643,
     "dias": 69,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -932,7 +932,7 @@
     "fecha": "30/09/2026",
     "valor": 924609,
     "dias": 63,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
