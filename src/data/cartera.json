@@ -1566,50 +1566,6 @@
     "cliente": "BAIRON ALEXIS JARAMILLO RAMIREZ",
     "Email": "E-Mail: mercamaxmelgar86@gmail.com",
     "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 57510",
-    "fecha": "14/08/2026",
-    "valor": 2862585,
-    "dias": 110,
-    "habilitado": false
-  },
-  {
-    "id": 1106895886,
-    "cliente": "BAIRON ALEXIS JARAMILLO RAMIREZ",
-    "Email": "E-Mail: mercamaxmelgar86@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 58366",
-    "fecha": "14/09/2026",
-    "valor": 2153055,
-    "dias": 79,
-    "habilitado": false
-  },
-  {
-    "id": 1106895886,
-    "cliente": "BAIRON ALEXIS JARAMILLO RAMIREZ",
-    "Email": "E-Mail: mercamaxmelgar86@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 59294",
-    "fecha": "16/10/2026",
-    "valor": 392057,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1106895886,
-    "cliente": "BAIRON ALEXIS JARAMILLO RAMIREZ",
-    "Email": "E-Mail: mercamaxmelgar86@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 59295",
-    "fecha": "16/10/2026",
-    "valor": 378220,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1106895886,
-    "cliente": "BAIRON ALEXIS JARAMILLO RAMIREZ",
-    "Email": "E-Mail: mercamaxmelgar86@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
     "fac": "SURA 59296",
     "fecha": "16/10/2026",
     "valor": 3865687,
@@ -15694,7 +15650,7 @@
     "fecha": "16/09/2026",
     "valor": 1017102,
     "dias": 77,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 20706009,

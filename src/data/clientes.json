@@ -6587,6 +6587,14 @@
             "direccion": "CR 1 11 18 ESTE Facatativá",
             "vendedor": "YEIMY LUCELY MEDINA FRANCO"
         }]
+    },
+    {
+        "id": 52071417,
+        "nombre": "AYDE MIRYAN SUSA MOLINA",
+        "sucursales": [{
+            "direccion": "CR 8 4 17 Carmen de Apicalá",
+            "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ"
+        }]
     }
 
 ]

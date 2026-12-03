@@ -4623,5 +4623,11 @@
         "nombre": "PROSPERO CUADROS",
         "cupo": 1000000,
         "Forma": "Contado"
+    },
+    {
+        "id": 52071417,
+        "nombre": "AYDE MIRYAN SUSA MOLINA",
+        "cupo": 1000000,
+        "Forma": "Contado"
     }
 ]
