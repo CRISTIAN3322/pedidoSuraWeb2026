@@ -6595,6 +6595,14 @@
             "direccion": "CR 8 4 17 Carmen de Apicalá",
             "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ"
         }]
+    },
+    {
+        "id": 79831936,
+        "nombre": "GUILLERMO ENRIQUE GUZMAN RAMIREZ",
+        "sucursales": [{
+            "direccion": "CL 1 A 3 74 BL B AP 404 Los Puentes Silvania",
+            "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ"
+        }]
     }
 
 ]

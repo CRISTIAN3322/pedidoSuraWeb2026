@@ -4629,5 +4629,11 @@
         "nombre": "AYDE MIRYAN SUSA MOLINA",
         "cupo": 1000000,
         "Forma": "Contado"
+    },
+    {
+        "id": 79831936,
+        "nombre": "GUILLERMO ENRIQUE GUZMAN RAMIREZ",
+        "cupo": 1000000,
+        "Forma": "Contado"
     }
 ]
