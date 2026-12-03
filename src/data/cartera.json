@@ -2871,17 +2871,6 @@
     "habilitado": true
   },
   {
-    "id": 1022348733,
-    "cliente": "DANELLY ROZO CESPEDES",
-    "Email": "E-Mail: danelly8805@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59028",
-    "fecha": "06/10/2026",
-    "valor": 1272320,
-    "dias": 57,
-    "habilitado": false
-  },
-  {
     "id": 3022348,
     "cliente": "DANIEL ARMENJO AGUDELO PINZON",
     "Email": "E-Mail: danielarmenjoagudelo@hotmail.com",
@@ -6109,17 +6098,6 @@
     "cliente": "GRUPO VADEL SAS",
     "Email": "E-Mail: gerencia@colsitiendas.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58946",
-    "fecha": "01/10/2026",
-    "valor": 984608,
-    "dias": 62,
-    "habilitado": false
-  },
-  {
-    "id": 901608815,
-    "cliente": "GRUPO VADEL SAS",
-    "Email": "E-Mail: gerencia@colsitiendas.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 59623",
     "fecha": "26/10/2026",
     "valor": 561068,
@@ -9097,28 +9075,6 @@
     "habilitado": true
   },
   {
-    "id": 79334453,
-    "cliente": "JESUS ANTONIO VIZCAYA DURAN",
-    "Email": "E-Mail: contabilidadfev.javd@outlook.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58186",
-    "fecha": "07/09/2026",
-    "valor": 1620917,
-    "dias": 86,
-    "habilitado": false
-  },
-  {
-    "id": 79334453,
-    "cliente": "JESUS ANTONIO VIZCAYA DURAN",
-    "Email": "E-Mail: contabilidadfev.javd@outlook.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59218",
-    "fecha": "13/10/2026",
-    "valor": 1592117,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
     "id": 1032491315,
     "cliente": "JHOAN SEBASTIAN MUÑOZ NIETO",
     "Email": "E-Mail: sebastianmz097@gmail.com",
@@ -11935,28 +11891,6 @@
     "habilitado": true
   },
   {
-    "id": 23925427,
-    "cliente": "MARIELINA JOYA DE MOGOLLON",
-    "Email": "E-Mail: marielajoya23@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 58876",
-    "fecha": "30/09/2026",
-    "valor": 3530649,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 23925427,
-    "cliente": "MARIELINA JOYA DE MOGOLLON",
-    "Email": "E-Mail: marielajoya23@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59398",
-    "fecha": "20/10/2026",
-    "valor": 1872726,
-    "dias": 43,
-    "habilitado": true
-  },
-  {
     "id": 41751247,
     "cliente": "MARINA HERNANDEZ PARRADO",
     "Email": "E-Mail: marina.h38@hotmail.com",
@@ -14689,17 +14623,6 @@
     "cliente": "PEDRO ELIAS REYES AMADO",
     "Email": "E-Mail: pedroreyes-71@hotmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59343",
-    "fecha": "19/10/2026",
-    "valor": 1084294,
-    "dias": 44,
-    "habilitado": true
-  },
-  {
-    "id": 79559988,
-    "cliente": "PEDRO ELIAS REYES AMADO",
-    "Email": "E-Mail: pedroreyes-71@hotmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 60880",
     "fecha": "30/11/2026",
     "valor": 1040677,
@@ -15617,17 +15540,6 @@
     "fecha": "09/10/2026",
     "valor": 1000,
     "dias": 54,
-    "habilitado": false
-  },
-  {
-    "id": 1032369338,
-    "cliente": "SANDRA MILENA DELGADO RODRIGUEZ",
-    "Email": "E-Mail: sandra2520115@yahoo.es",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 58613",
-    "fecha": "21/09/2026",
-    "valor": 3356350,
-    "dias": 72,
     "habilitado": false
   },
   {
