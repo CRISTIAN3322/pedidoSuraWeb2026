@@ -10234,17 +10234,6 @@
     "cliente": "JUAN DAVID ROSALES RODRIGUEZ",
     "Email": "E-Mail: facturaelectronicacoora291@hotmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59198",
-    "fecha": "13/10/2026",
-    "valor": 2479605,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 16052943,
-    "cliente": "JUAN DAVID ROSALES RODRIGUEZ",
-    "Email": "E-Mail: facturaelectronicacoora291@hotmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 60044",
     "fecha": "06/11/2026",
     "valor": 2587821,
