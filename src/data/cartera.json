@@ -10057,28 +10057,6 @@
     "id": 17634873,
     "cliente": "JOSE VARGAS RINCON",
     "Email": "E-Mail: secretarialibertadore@colsitiendas.com",
-    "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 58964",
-    "fecha": "02/10/2026",
-    "valor": 900129,
-    "dias": 61,
-    "habilitado": false
-  },
-  {
-    "id": 17634873,
-    "cliente": "JOSE VARGAS RINCON",
-    "Email": "E-Mail: secretarialibertadore@colsitiendas.com",
-    "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 58967",
-    "fecha": "02/10/2026",
-    "valor": 593286,
-    "dias": 61,
-    "habilitado": false
-  },
-  {
-    "id": 17634873,
-    "cliente": "JOSE VARGAS RINCON",
-    "Email": "E-Mail: secretarialibertadore@colsitiendas.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 59553",
     "fecha": "23/10/2026",
@@ -10106,17 +10084,6 @@
     "fecha": "23/10/2026",
     "valor": 1086225,
     "dias": 40,
-    "habilitado": true
-  },
-  {
-    "id": 17634873,
-    "cliente": "JOSE VARGAS RINCON",
-    "Email": "E-Mail: secretarialibertadore@colsitiendas.com",
-    "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 59816",
-    "fecha": "31/10/2026",
-    "valor": 849308,
-    "dias": 32,
     "habilitado": true
   },
   {
