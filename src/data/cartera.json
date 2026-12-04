@@ -2842,17 +2842,6 @@
     "cliente": "CUBILLOS & CAGUEÑAS SAS",
     "Email": "E-Mail: cubilloscaguenas@gmail.com",
     "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58827",
-    "fecha": "28/09/2026",
-    "valor": 586461,
-    "dias": 65,
-    "habilitado": false
-  },
-  {
-    "id": 901430480,
-    "cliente": "CUBILLOS & CAGUEÑAS SAS",
-    "Email": "E-Mail: cubilloscaguenas@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
     "fac": "SURA 59818",
     "fecha": "31/10/2026",
     "valor": 1805791,
