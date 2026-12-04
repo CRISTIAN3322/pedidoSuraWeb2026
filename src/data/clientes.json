@@ -6603,6 +6603,14 @@
             "direccion": "CL 1 A 3 74 BL B AP 404 Los Puentes Silvania",
             "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ"
         }]
+    },
+    {
+        "id": 1072593760,
+        "nombre": "LUIS CARLOS JIMENEZ VANEGAS",
+        "sucursales": [{
+            "direccion": "CL 64 D 116 C 04 Villa Teresita",
+            "vendedor": "ESTHER ANGELA SALAZAR MORA"
+        }]
     }
 
 ]
