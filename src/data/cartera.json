@@ -411,17 +411,6 @@
     "cliente": "ALFONSO BAUTISTA ORTIZ",
     "Email": "E-Mail: alfonsobautista.fac@gmail.com",
     "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 58926",
-    "fecha": "30/09/2026",
-    "valor": 728302,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 5656994,
-    "cliente": "ALFONSO BAUTISTA ORTIZ",
-    "Email": "E-Mail: alfonsobautista.fac@gmail.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
     "fac": "SURA 59687",
     "fecha": "27/10/2026",
     "valor": 1513775,
@@ -10954,17 +10943,6 @@
     "valor": 399235,
     "dias": 14,
     "habilitado": true
-  },
-  {
-    "id": 11413874,
-    "cliente": "LUIS ALBERTO GUTIERREZ GUTIERREZ",
-    "Email": "E-Mail: luisalbertoguty2385@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59256",
-    "fecha": "15/10/2026",
-    "valor": 1998569,
-    "dias": 48,
-    "habilitado": false
   },
   {
     "id": 11413874,
