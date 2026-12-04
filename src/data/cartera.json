@@ -1933,7 +1933,7 @@
     "fecha": "16/10/2026",
     "valor": 1624392,
     "dias": 47,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79358518,
@@ -1944,7 +1944,7 @@
     "fecha": "16/10/2026",
     "valor": 5115136,
     "dias": 47,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79358518,
