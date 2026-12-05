@@ -1621,17 +1621,6 @@
     "cliente": "BERNARDO PRIETO BENAVIDES",
     "Email": "E-Mail: sg79340759@gmail.com",
     "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 45279",
-    "fecha": "16/06/2025",
-    "valor": 7870787,
-    "dias": 534,
-    "habilitado": false
-  },
-  {
-    "id": 79340759,
-    "cliente": "BERNARDO PRIETO BENAVIDES",
-    "Email": "E-Mail: sg79340759@gmail.com",
-    "vendedor": "CONSUELO MUÑOZ",
     "fac": "SURA 60103",
     "fecha": "09/11/2026",
     "valor": 1063382,
@@ -3539,28 +3528,6 @@
     "fecha": "25/11/2026",
     "valor": 88807,
     "dias": 7,
-    "habilitado": true
-  },
-  {
-    "id": 1024537215,
-    "cliente": "EDISSON LEONARDO MORA MORA",
-    "Email": "E-Mail: cooratiendaslafragua@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59181",
-    "fecha": "13/10/2026",
-    "valor": 2694269,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 1024537215,
-    "cliente": "EDISSON LEONARDO MORA MORA",
-    "Email": "E-Mail: cooratiendaslafragua@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59342",
-    "fecha": "19/10/2026",
-    "valor": 1295997,
-    "dias": 44,
     "habilitado": true
   },
   {
@@ -6208,39 +6175,6 @@
     "cliente": "HEIDY JOHANA RODRIGUEZ RODRIGUEZ",
     "Email": "E-Mail: suplazarr02@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58697",
-    "fecha": "24/09/2026",
-    "valor": 5592752,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 1013579237,
-    "cliente": "HEIDY JOHANA RODRIGUEZ RODRIGUEZ",
-    "Email": "E-Mail: suplazarr02@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58770",
-    "fecha": "25/09/2026",
-    "valor": 7663626,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 1013579237,
-    "cliente": "HEIDY JOHANA RODRIGUEZ RODRIGUEZ",
-    "Email": "E-Mail: suplazarr02@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58919",
-    "fecha": "30/09/2026",
-    "valor": 613778,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 1013579237,
-    "cliente": "HEIDY JOHANA RODRIGUEZ RODRIGUEZ",
-    "Email": "E-Mail: suplazarr02@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 59544",
     "fecha": "23/10/2026",
     "valor": 1725552,
@@ -8800,28 +8734,6 @@
     "habilitado": false
   },
   {
-    "id": 1030582270,
-    "cliente": "JAIRO ANDRES BENITO VELASQUEZ",
-    "Email": "E-Mail: andres9010_07@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58185",
-    "fecha": "07/09/2026",
-    "valor": 3747917,
-    "dias": 86,
-    "habilitado": false
-  },
-  {
-    "id": 1030582270,
-    "cliente": "JAIRO ANDRES BENITO VELASQUEZ",
-    "Email": "E-Mail: andres9010_07@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58671",
-    "fecha": "23/09/2026",
-    "valor": 1685457,
-    "dias": 70,
-    "habilitado": false
-  },
-  {
     "id": 80002112,
     "cliente": "JAVIER MAURICIO ORTIZ CAGUEÑAS",
     "Email": "E-Mail: almacenlosandesjyd@gmail.com",
@@ -11328,17 +11240,6 @@
     "valor": 281351,
     "dias": 5,
     "habilitado": true
-  },
-  {
-    "id": 30237214,
-    "cliente": "LUZ OFELIA CLAROS CARDENAS",
-    "Email": "E-Mail: luzofeliaclaros01@gmail.com",
-    "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 58818",
-    "fecha": "28/09/2026",
-    "valor": 1456808,
-    "dias": 65,
-    "habilitado": false
   },
   {
     "id": 30237214,
@@ -17048,17 +16949,6 @@
     "valor": 330999,
     "dias": 2,
     "habilitado": true
-  },
-  {
-    "id": 11412862,
-    "cliente": "WILMER LEONIDAS MEDINA CAGUEÑAS",
-    "Email": "E-Mail: saidarocio@hotmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59054",
-    "fecha": "07/10/2026",
-    "valor": 1531523,
-    "dias": 56,
-    "habilitado": false
   },
   {
     "id": 11413337,
