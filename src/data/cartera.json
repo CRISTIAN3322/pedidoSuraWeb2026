@@ -547,7 +547,7 @@
     "fecha": "13/10/2026",
     "valor": 1244979,
     "dias": 50,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 52530962,
