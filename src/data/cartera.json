@@ -9871,28 +9871,6 @@
     "cliente": "JUAN CARLOS BETANCOURT SANDOVAL",
     "Email": "E-Mail: ahorramas.lapaz@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59045",
-    "fecha": "07/10/2026",
-    "valor": 2200852,
-    "dias": 56,
-    "habilitado": false
-  },
-  {
-    "id": 1107054687,
-    "cliente": "JUAN CARLOS BETANCOURT SANDOVAL",
-    "Email": "E-Mail: ahorramas.lapaz@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59652",
-    "fecha": "26/10/2026",
-    "valor": 1146303,
-    "dias": 37,
-    "habilitado": true
-  },
-  {
-    "id": 1107054687,
-    "cliente": "JUAN CARLOS BETANCOURT SANDOVAL",
-    "Email": "E-Mail: ahorramas.lapaz@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 59739",
     "fecha": "28/10/2026",
     "valor": 904902,
