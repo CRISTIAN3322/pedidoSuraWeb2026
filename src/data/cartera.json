@@ -1753,17 +1753,6 @@
     "cliente": "CAMILO GUTIERREZ NOVOA",
     "Email": "E-Mail: alimentadordld@gmail.com",
     "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 58763",
-    "fecha": "25/09/2026",
-    "valor": 1158966,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 11407815,
-    "cliente": "CAMILO GUTIERREZ NOVOA",
-    "Email": "E-Mail: alimentadordld@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
     "fac": "SURA 60118",
     "fecha": "09/11/2026",
     "valor": 2582412,
@@ -6389,39 +6378,6 @@
     "valor": 5366487,
     "dias": 8,
     "habilitado": true
-  },
-  {
-    "id": 19358282,
-    "cliente": "HUGO ALFONSO TRIANA LOPEZ",
-    "Email": "E-Mail: leonardofonseca12@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58854",
-    "fecha": "29/09/2026",
-    "valor": 2218764,
-    "dias": 64,
-    "habilitado": false
-  },
-  {
-    "id": 19358282,
-    "cliente": "HUGO ALFONSO TRIANA LOPEZ",
-    "Email": "E-Mail: leonardofonseca12@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59101",
-    "fecha": "08/10/2026",
-    "valor": 972182,
-    "dias": 55,
-    "habilitado": false
-  },
-  {
-    "id": 19358282,
-    "cliente": "HUGO ALFONSO TRIANA LOPEZ",
-    "Email": "E-Mail: leonardofonseca12@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59102",
-    "fecha": "08/10/2026",
-    "valor": 301182,
-    "dias": 55,
-    "habilitado": false
   },
   {
     "id": 19358282,
