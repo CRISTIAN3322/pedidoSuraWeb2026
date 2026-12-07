@@ -2105,17 +2105,6 @@
     "cliente": "CARLOS RAMIRO CAGUEÑAS GUTIERREZ",
     "Email": "E-Mail: carloscaguenas2684@gmail.com",
     "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 58863",
-    "fecha": "30/09/2026",
-    "valor": 1762868,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 11410751,
-    "cliente": "CARLOS RAMIRO CAGUEÑAS GUTIERREZ",
-    "Email": "E-Mail: carloscaguenas2684@gmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
     "fac": "SURA 60334",
     "fecha": "17/11/2026",
     "valor": 1951844,
@@ -7920,17 +7909,6 @@
     "habilitado": false
   },
   {
-    "id": 900580849,
-    "cliente": "INVERSIONES LAITON GONZALEZ SAS",
-    "Email": "E-Mail: superpremier2@hotmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59081",
-    "fecha": "07/10/2026",
-    "valor": 4091868,
-    "dias": 56,
-    "habilitado": false
-  },
-  {
     "id": 901182989,
     "cliente": "INVERSIONES LIMAR FC SAS",
     "Email": "E-Mail: marlenecastro11@outlook.com",
@@ -8925,28 +8903,6 @@
     "cliente": "JOHN FREDY VIVAS ZAMORA",
     "Email": "E-Mail: goldmarketfe@hotmail.com",
     "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 58151",
-    "fecha": "07/09/2026",
-    "valor": 1231692,
-    "dias": 86,
-    "habilitado": false
-  },
-  {
-    "id": 79726717,
-    "cliente": "JOHN FREDY VIVAS ZAMORA",
-    "Email": "E-Mail: goldmarketfe@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 58667",
-    "fecha": "23/09/2026",
-    "valor": 687798,
-    "dias": 70,
-    "habilitado": false
-  },
-  {
-    "id": 79726717,
-    "cliente": "JOHN FREDY VIVAS ZAMORA",
-    "Email": "E-Mail: goldmarketfe@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
     "fac": "SURA 59585",
     "fecha": "23/10/2026",
     "valor": 680615,
@@ -9084,28 +9040,6 @@
     "valor": 311268,
     "dias": 9,
     "habilitado": true
-  },
-  {
-    "id": 79753340,
-    "cliente": "JOSE ALIRIO TRIANA GARCIA",
-    "Email": "E-Mail: distrimerkar.sandiego@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59236",
-    "fecha": "14/10/2026",
-    "valor": 1566760,
-    "dias": 49,
-    "habilitado": false
-  },
-  {
-    "id": 79753340,
-    "cliente": "JOSE ALIRIO TRIANA GARCIA",
-    "Email": "E-Mail: distrimerkar.sandiego@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59237",
-    "fecha": "14/10/2026",
-    "valor": 157592,
-    "dias": 49,
-    "habilitado": false
   },
   {
     "id": 11411907,
