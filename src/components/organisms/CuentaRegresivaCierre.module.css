@@ -1,0 +1,136 @@
+.cierre {
+  width: min(440px, 100%);
+  margin: 0 auto 1.75rem;
+}
+
+.escena {
+  position: relative;
+  width: 100%;
+}
+
+.grinch {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 86%;
+  height: auto;
+  margin: 0 auto -12%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.reloj {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.2rem;
+  background:
+    radial-gradient(ellipse at center, #2a0707 0%, #0b0b0b 68%);
+  border: 3px solid #1c1c1c;
+  border-radius: 16px;
+  box-shadow:
+    inset 0 0 28px rgba(255, 30, 30, 0.16),
+    0 12px 24px rgba(0, 0, 0, 0.28);
+  padding: 16% 0.55rem 0.85rem;
+}
+
+.unidad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 3.1rem;
+}
+
+.numero {
+  font-family: 'Courier New', Courier, ui-monospace, monospace;
+  font-weight: 700;
+  font-size: clamp(1.55rem, 7vw, 2.55rem);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: #ff1f1f;
+  text-shadow:
+    0 0 2px #ffe0e0,
+    0 0 8px #ff2020,
+    0 0 18px rgba(255, 0, 0, 0.85);
+}
+
+.etiqueta {
+  margin-top: 0.35rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ff6b6b;
+}
+
+.separador {
+  font-family: 'Courier New', Courier, ui-monospace, monospace;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 6vw, 2.2rem);
+  line-height: 0.85;
+  color: #ff1f1f;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+  animation: cierre-parpadeo 1s step-end infinite;
+}
+
+.letrero {
+  margin: 0.7rem 0 0;
+  padding: 0.7rem 0.9rem;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(0.82rem, 3.4vw, 1.05rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff8ea;
+  background: linear-gradient(180deg, #d32727 0%, #8e1212 100%);
+  border: 3px solid #f3e2c2;
+  border-radius: 10px;
+  box-shadow: 0 5px 0 #5c0d0d, 0 10px 16px rgba(0, 0, 0, 0.16);
+}
+
+@keyframes cierre-parpadeo {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@media (max-width: 480px) {
+  .cierre {
+    width: min(100%, 360px);
+    margin-bottom: 1.25rem;
+  }
+
+  .grinch {
+    width: 92%;
+    margin-bottom: -14%;
+  }
+
+  .reloj {
+    gap: 0.1rem;
+    padding: 18% 0.3rem 0.65rem;
+    border-radius: 12px;
+  }
+
+  .unidad {
+    min-width: 2.5rem;
+  }
+
+  .etiqueta {
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+  }
+
+  .letrero {
+    padding: 0.6rem 0.55rem;
+    border-width: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .separador {
+    animation: none;
+  }
+}
