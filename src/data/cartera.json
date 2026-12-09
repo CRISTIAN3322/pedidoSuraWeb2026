@@ -451,17 +451,6 @@
     "habilitado": true
   },
   {
-    "id": 80030930,
-    "cliente": "ALFREDO RIOS VALENCIA",
-    "Email": "E-Mail: alfredorios.fac@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59056",
-    "fecha": "07/10/2026",
-    "valor": 2437253,
-    "dias": 56,
-    "habilitado": false
-  },
-  {
     "id": 4228833,
     "cliente": "ALIRIO ENRIQUE CASTELLANOS CORTES",
     "Email": "E-Mail: aleidacastellanos13@hotmail.com",
