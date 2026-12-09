@@ -2,6 +2,7 @@
 import ClienteSelector from '../components/organisms/ClienteSelector.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BloqueoHorario from '../components/organisms/BloqueoHorario.astro';
+import CuentaRegresivaCierre from "../components/organisms/CuentaRegresivaCierre.jsx";
 ---
 
 <script>
@@ -15,7 +16,7 @@ import BloqueoHorario from '../components/organisms/BloqueoHorario.astro';
 </script>
 <BaseLayout title="Selección de Cliente - Sura Pedidos Web" description="Selecciona un cliente para realizar un pedido">
     <BloqueoHorario />
-    
+    <CuentaRegresivaCierre client:load />
     <div class="container">
         <header class="page-header">
             <h2>Selección de Cliente</h2>
