@@ -10894,17 +10894,6 @@
     "cliente": "LUIS HUMBERTO PABON HERRERA",
     "Email": "E-Mail: norkafan@hotmail.com",
     "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59099",
-    "fecha": "08/10/2026",
-    "valor": 1012,
-    "dias": 55,
-    "habilitado": false
-  },
-  {
-    "id": 11408455,
-    "cliente": "LUIS HUMBERTO PABON HERRERA",
-    "Email": "E-Mail: norkafan@hotmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
     "fac": "SURA 60295",
     "fecha": "13/11/2026",
     "valor": 11476758,
@@ -12537,17 +12526,6 @@
     "fecha": "20/11/2026",
     "valor": 1041486,
     "dias": 12,
-    "habilitado": true
-  },
-  {
-    "id": 900497319,
-    "cliente": "MERCADOS MERCALIDER SAS",
-    "Email": "E-Mail: mercalidersas@hotmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59409",
-    "fecha": "20/10/2026",
-    "valor": 2756752,
-    "dias": 43,
     "habilitado": true
   },
   {
