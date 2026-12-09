@@ -14025,17 +14025,6 @@
     "habilitado": true
   },
   {
-    "id": 80151130,
-    "cliente": "OSCAR HERNANDO ORTIZ CAGUEÑAS",
-    "Email": "E-Mail: oscarortiz170@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 58921",
-    "fecha": "30/09/2026",
-    "valor": 1908283,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
     "id": 3199694,
     "cliente": "OSCAR RUBEN FORERO MARQUEZ",
     "Email": "E-Mail: maxitenjo@hotmail.com",
@@ -16794,28 +16783,6 @@
     "fecha": "23/11/2026",
     "valor": 504955,
     "dias": 9,
-    "habilitado": true
-  },
-  {
-    "id": 79331033,
-    "cliente": "WILSON BECERRA JARAMILLO",
-    "Email": "E-Mail: w-becerra@hotmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 58871",
-    "fecha": "30/09/2026",
-    "valor": 1951343,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 79331033,
-    "cliente": "WILSON BECERRA JARAMILLO",
-    "Email": "E-Mail: w-becerra@hotmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59545",
-    "fecha": "23/10/2026",
-    "valor": 216466,
-    "dias": 40,
     "habilitado": true
   },
   {
