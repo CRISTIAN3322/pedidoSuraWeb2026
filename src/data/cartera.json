@@ -5962,17 +5962,6 @@
     "habilitado": true
   },
   {
-    "id": 91109237,
-    "cliente": "GUSTAVO RUIZ FRANCO",
-    "Email": "E-Mail: gustavoruiz.fac@gmail.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 58439",
-    "fecha": "15/09/2026",
-    "valor": 2169315,
-    "dias": 78,
-    "habilitado": false
-  },
-  {
     "id": 19493768,
     "cliente": "HECTOR ALIRIO NOVOA CAGUEÑAS",
     "Email": "E-Mail: th.asesoriascontables@gmail.com",
