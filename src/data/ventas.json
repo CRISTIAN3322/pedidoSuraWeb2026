@@ -150,7 +150,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 87804
+                        "total": 248796
                     }
                 ]
             },
@@ -563,7 +563,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 58908
+                        "total": 99291
                     }
                 ]
             },
@@ -669,7 +669,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1183457
+                        "total": 991149
                     }
                 ]
             },
@@ -722,7 +722,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 187646
+                        "total": 128198
                     }
                 ]
             },
@@ -1012,7 +1012,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 452484
+                        "total": 416412
                     }
                 ]
             },
@@ -1065,7 +1065,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -860682
+                        "total": -872772
                     }
                 ]
             },
@@ -1090,7 +1090,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 8531413
+                        "total": 8701733
                     }
                 ]
             },
@@ -1143,7 +1143,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 4331888
+                        "total": 4317461
                     }
                 ]
             },
@@ -1235,7 +1235,7 @@
                 "ventas_por_mes": [
                     {
                         "mes": "FEBRERO",
-                        "total": -411672
+                        "total": -411673
                     },
                     {
                         "mes": "MARZO",
@@ -1444,7 +1444,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 208296
+                        "total": 5338695
                     }
                 ]
             },
@@ -3051,7 +3051,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 676920
+                        "total": 5353080
                     }
                 ]
             },
@@ -3104,7 +3104,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 255624
+                        "total": 201960
                     }
                 ]
             },
@@ -3202,7 +3202,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 17214375
+                        "total": 22755717
                     }
                 ]
             },
@@ -3314,6 +3314,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2020351
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 67284
                     }
                 ]
             },
@@ -3366,7 +3370,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 94300
+                        "total": 229400
                     }
                 ]
             },
@@ -3566,7 +3570,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 832083
+                        "total": 1841145
                     }
                 ]
             },
@@ -3660,7 +3664,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 87812
+                        "total": 263436
                     }
                 ]
             },
@@ -3713,7 +3717,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 364766
+                        "total": 504710
                     }
                 ]
             },
@@ -3844,7 +3848,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1026768
+                        "total": 1421688
                     }
                 ]
             },
@@ -3950,7 +3954,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 106896
+                        "total": 463836
                     }
                 ]
             },
@@ -4146,7 +4150,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 844068
+                        "total": 1086060
                     }
                 ]
             },
@@ -4187,7 +4191,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1249800
+                        "total": 2647800
                     }
                 ]
             },
@@ -4240,7 +4244,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 5679854
+                        "total": 6530636
                     }
                 ]
             },
@@ -4376,7 +4380,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 796800
+                        "total": 1265180
                     }
                 ]
             },
@@ -4425,7 +4429,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 413828
+                        "total": 387440
                     }
                 ]
             },
@@ -5514,7 +5518,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 175608
+                        "total": 409752
                     }
                 ]
             },
@@ -5567,7 +5571,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 27190
+                        "total": 59818
                     }
                 ]
             },
@@ -5620,7 +5624,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1417234
+                        "total": 1874386
                     }
                 ]
             },
@@ -5726,7 +5730,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 282816
+                        "total": 316458
                     }
                 ]
             },
@@ -5829,6 +5833,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 499731
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 33882
                     }
                 ]
             },
@@ -5837,7 +5845,7 @@
                 "ventas_por_mes": [
                     {
                         "mes": "ENERO",
-                        "total": 1979423
+                        "total": 1979422
                     },
                     {
                         "mes": "FEBRERO",
@@ -5873,7 +5881,7 @@
                     },
                     {
                         "mes": "OCTUBRE",
-                        "total": 3104588
+                        "total": 3104587
                     },
                     {
                         "mes": "NOVIEMBRE",
@@ -5934,7 +5942,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 144838
+                        "total": 241304
                     }
                 ]
             },
@@ -5943,7 +5951,7 @@
                 "ventas_por_mes": [
                     {
                         "mes": "ENERO",
-                        "total": 5987239
+                        "total": 5987240
                     },
                     {
                         "mes": "FEBRERO",
@@ -5955,7 +5963,7 @@
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 11541478
+                        "total": 11541479
                     },
                     {
                         "mes": "MAYO",
@@ -5975,7 +5983,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 10623149
+                        "total": 10623150
                     },
                     {
                         "mes": "OCTUBRE",
@@ -5987,7 +5995,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 4278134
+                        "total": 5490914
                     }
                 ]
             },
@@ -6126,7 +6134,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 77932
+                        "total": 465337
                     }
                 ]
             },
@@ -6261,7 +6269,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2412132
+                        "total": 2986890
                     }
                 ]
             },
@@ -6314,7 +6322,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 123060
+                        "total": 1476644
                     }
                 ]
             },
@@ -6388,7 +6396,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 210192
+                        "total": 655980
                     }
                 ]
             },
@@ -6441,7 +6449,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 317070
+                        "total": 414630
                     }
                 ]
             },
@@ -6613,7 +6621,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -1124665
+                        "total": -805945
                     }
                 ]
             },
@@ -6654,7 +6662,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 62834594
+                        "total": 62834593
                     },
                     {
                         "mes": "OCTUBRE",
@@ -6666,7 +6674,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 17279161
+                        "total": 21750251
                     }
                 ]
             },
@@ -6719,7 +6727,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 358784
+                        "total": 596444
                     }
                 ]
             },
@@ -6814,7 +6822,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 403056
+                        "total": 592656
                     }
                 ]
             },
@@ -6958,7 +6966,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 695798
+                        "total": 1043697
                     }
                 ]
             },
@@ -7064,7 +7072,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -14616
+                        "total": 290648
                     }
                 ]
             },
@@ -7117,7 +7125,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 5539013
+                        "total": 6238507
                     }
                 ]
             },
@@ -7170,7 +7178,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1226758
+                        "total": 4743839
                     }
                 ]
             },
@@ -7281,7 +7289,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 149394
+                        "total": 194120
                     }
                 ]
             },
@@ -7331,6 +7339,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 1356485
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 81300
                     }
                 ]
             },
@@ -7380,6 +7392,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 718227
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 29490
                     }
                 ]
             },
@@ -7432,7 +7448,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 94230
+                        "total": 971872
                     }
                 ]
             },
@@ -7485,7 +7501,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 645720
+                        "total": 826578
                     }
                 ]
             },
@@ -7538,7 +7554,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 335788
+                        "total": 1127696
                     }
                 ]
             },
@@ -7547,11 +7563,11 @@
                 "ventas_por_mes": [
                     {
                         "mes": "ENERO",
-                        "total": 287988
+                        "total": 287990
                     },
                     {
                         "mes": "FEBRERO",
-                        "total": 582074
+                        "total": 582076
                     },
                     {
                         "mes": "MARZO",
@@ -7571,7 +7587,7 @@
                     },
                     {
                         "mes": "JULIO",
-                        "total": 417780
+                        "total": 417781
                     },
                     {
                         "mes": "AGOSTO",
@@ -7584,6 +7600,10 @@
                     {
                         "mes": "OCTUBRE",
                         "total": 425793
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 142862
                     }
                 ]
             },
@@ -7636,7 +7656,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 41631
+                        "total": 228464
                     }
                 ]
             },
@@ -7689,7 +7709,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 244538
+                        "total": 293455
                     }
                 ]
             },
@@ -7742,7 +7762,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 337578
+                        "total": 784318
                     }
                 ]
             },
@@ -7784,7 +7804,7 @@
                 "ventas_por_mes": [
                     {
                         "mes": "ENERO",
-                        "total": 4279964
+                        "total": 4279965
                     },
                     {
                         "mes": "FEBRERO",
@@ -7828,7 +7848,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2820078
+                        "total": 4826364
                     }
                 ]
             },
@@ -7881,7 +7901,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 347120
+                        "total": 671660
                     }
                 ]
             },
@@ -7934,7 +7954,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 784141
+                        "total": 891037
                     }
                 ]
             },
@@ -7987,7 +8007,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 797368
+                        "total": 1748887
                     }
                 ]
             },
@@ -8089,7 +8109,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -91188
+                        "total": -19044
                     }
                 ]
             },
@@ -8142,7 +8162,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 13868016
+                        "total": 15344250
                     }
                 ]
             },
@@ -8220,7 +8240,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1563773
+                        "total": 5574712
                     }
                 ]
             },
@@ -8294,7 +8314,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 699348
+                        "total": 1524864
                     }
                 ]
             },
@@ -8349,6 +8369,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 38066
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 21752
                     }
                 ]
             },
@@ -8394,6 +8418,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2847204
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 441738
                     }
                 ]
             },
@@ -8442,7 +8470,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2633106
+                        "total": 3080804
                     }
                 ]
             },
@@ -8491,7 +8519,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1091038
+                        "total": 1257394
                     }
                 ]
             },
@@ -8745,6 +8773,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2442540
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 607722
                     }
                 ]
             },
@@ -8842,7 +8874,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -20085
+                        "total": 2168415
                     }
                 ]
             },
@@ -8895,7 +8927,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 4004045
+                        "total": 8520629
                     }
                 ]
             },
@@ -8948,7 +8980,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 136344
+                        "total": 619080
                     }
                 ]
             },
@@ -9001,7 +9033,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 576100
+                        "total": 911650
                     }
                 ]
             },
@@ -9027,6 +9059,10 @@
                     {
                         "mes": "OCTUBRE",
                         "total": 225880
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 86320
                     }
                 ]
             },
@@ -9079,7 +9115,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 96046
+                        "total": 573496
                     }
                 ]
             },
@@ -9132,7 +9168,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 465892
+                        "total": 1491144
                     }
                 ]
             },
@@ -9181,7 +9217,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 100410
+                        "total": 136260
                     }
                 ]
             },
@@ -9234,7 +9270,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 445016
+                        "total": 614684
                     }
                 ]
             },
@@ -9287,7 +9323,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 276982
+                        "total": 735598
                     }
                 ]
             },
@@ -9333,6 +9369,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 1162534
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 59448
                     }
                 ]
             },
@@ -9418,7 +9458,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 870229
+                        "total": 5775413
                     }
                 ]
             },
@@ -9471,7 +9511,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 295695
+                        "total": 1427179
                     }
                 ]
             },
@@ -9524,7 +9564,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2445240
+                        "total": 3082032
                     }
                 ]
             },
@@ -9574,6 +9614,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 1497382
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 2897328
                     }
                 ]
             },
@@ -9648,6 +9692,10 @@
                     {
                         "mes": "OCTUBRE",
                         "total": 312396
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 89256
                     }
                 ]
             },
@@ -9697,6 +9745,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 218448
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 219312
                     }
                 ]
             },
@@ -9745,7 +9797,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -52074
+                        "total": 1249980
                     }
                 ]
             },
@@ -9794,7 +9846,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1145500
+                        "total": 2899300
                     }
                 ]
             },
@@ -9847,7 +9899,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 7859629
+                        "total": 20938079
                     }
                 ]
             },
@@ -9979,7 +10031,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 404200
+                        "total": 501208
                     }
                 ]
             },
@@ -10013,6 +10065,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 137094
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 684825
                     }
                 ]
             },
@@ -10041,7 +10097,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -4258
+                        "total": 207507
                     }
                 ]
             },
@@ -10087,6 +10143,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 684735
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 460041
                     }
                 ]
             },
@@ -10276,7 +10336,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 22564
+                        "total": 1530112
                     }
                 ]
             }
@@ -10412,7 +10472,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 38414
+                        "total": 107928
                     }
                 ]
             },
@@ -10514,7 +10574,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2605154
+                        "total": 5144092
                     }
                 ]
             },
@@ -10616,7 +10676,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 55244
+                        "total": 603878
                     }
                 ]
             },
@@ -10665,7 +10725,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 181200
+                        "total": 262650
                     }
                 ]
             },
@@ -10743,7 +10803,7 @@
                     },
                     {
                         "mes": "AGOSTO",
-                        "total": 618846
+                        "total": 618845
                     },
                     {
                         "mes": "SEPTIEMBRE",
@@ -10759,7 +10819,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 94230
+                        "total": 387704
                     }
                 ]
             },
@@ -10812,7 +10872,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 54084
+                        "total": 110064
                     }
                 ]
             },
@@ -10862,6 +10922,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2989671
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 1118971
                     }
                 ]
             },
@@ -10959,7 +11023,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 398132
+                        "total": 655612
                     }
                 ]
             },
@@ -11012,7 +11076,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -14619
+                        "total": 805546
                     }
                 ]
             },
@@ -11061,7 +11125,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -145700
+                        "total": 226352
                     }
                 ]
             },
@@ -11144,6 +11208,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 3262024
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 2190366
                     }
                 ]
             },
@@ -11193,6 +11261,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 6092959
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 1859508
                     }
                 ]
             },
@@ -11245,7 +11317,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 732744
+                        "total": 1064376
                     }
                 ]
             },
@@ -11295,6 +11367,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 309568
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 97560
                     }
                 ]
             },
@@ -11343,7 +11419,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 283196
+                        "total": 327880
                     }
                 ]
             },
@@ -11396,7 +11472,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 367272
+                        "total": 758562
                     }
                 ]
             },
@@ -11449,7 +11525,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 8149184
+                        "total": 15471432
                     }
                 ]
             },
@@ -11602,6 +11678,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2091753
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 365464
                     }
                 ]
             },
@@ -11710,7 +11790,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2288210
+                        "total": 6348994
                     }
                 ]
             },
@@ -11740,6 +11820,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2750780
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 846708
                     }
                 ]
             },
@@ -11787,6 +11871,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 503592
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 171900
                     }
                 ]
             },
@@ -11807,7 +11895,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 547656
+                        "total": 2688912
                     }
                 ]
             },
@@ -11949,7 +12037,7 @@
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 390677
+                        "total": 390678
                     },
                     {
                         "mes": "MAYO",
@@ -12043,7 +12131,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 7744192
+                        "total": 7744193
                     },
                     {
                         "mes": "OCTUBRE",
@@ -12051,7 +12139,7 @@
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 2699346
+                        "total": 2699347
                     },
                     {
                         "mes": "DICIEMBRE",
@@ -12121,7 +12209,7 @@
                     },
                     {
                         "mes": "FEBRERO",
-                        "total": 2127212
+                        "total": 2127214
                     },
                     {
                         "mes": "MARZO",
@@ -12133,11 +12221,11 @@
                     },
                     {
                         "mes": "MAYO",
-                        "total": 329522
+                        "total": 329523
                     },
                     {
                         "mes": "JUNIO",
-                        "total": 660942
+                        "total": 660943
                     },
                     {
                         "mes": "JULIO",
@@ -12145,7 +12233,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 390932
+                        "total": 390933
                     },
                     {
                         "mes": "OCTUBRE",
@@ -12252,11 +12340,11 @@
                     },
                     {
                         "mes": "MAYO",
-                        "total": 561697
+                        "total": 561698
                     },
                     {
                         "mes": "JUNIO",
-                        "total": 816949
+                        "total": 816950
                     },
                     {
                         "mes": "JULIO",
@@ -12268,7 +12356,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 8853539
+                        "total": 8853540
                     },
                     {
                         "mes": "OCTUBRE",
@@ -12378,7 +12466,7 @@
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 1370546
+                        "total": 1370547
                     },
                     {
                         "mes": "DICIEMBRE",
@@ -12399,11 +12487,11 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 3100256
+                        "total": 3100257
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 4070240
+                        "total": 4070241
                     },
                     {
                         "mes": "MAYO",
@@ -12423,11 +12511,11 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 5037533
+                        "total": 5037532
                     },
                     {
                         "mes": "OCTUBRE",
-                        "total": 10906347
+                        "total": 10906349
                     },
                     {
                         "mes": "NOVIEMBRE",
@@ -12452,11 +12540,11 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 883724
+                        "total": 883725
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 712162
+                        "total": 712163
                     },
                     {
                         "mes": "MAYO",
@@ -12468,7 +12556,7 @@
                     },
                     {
                         "mes": "JULIO",
-                        "total": 1399852
+                        "total": 1399853
                     }
                 ]
             },
@@ -12672,11 +12760,11 @@
                     },
                     {
                         "mes": "OCTUBRE",
-                        "total": 692122
+                        "total": 692123
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 2091138
+                        "total": 2091139
                     },
                     {
                         "mes": "DICIEMBRE",
@@ -12697,15 +12785,15 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 8846352
+                        "total": 8846353
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 4831283
+                        "total": 4831284
                     },
                     {
                         "mes": "MAYO",
-                        "total": 7890859
+                        "total": 7890860
                     },
                     {
                         "mes": "JUNIO",
@@ -12713,15 +12801,15 @@
                     },
                     {
                         "mes": "JULIO",
-                        "total": 9672169
+                        "total": 9672168
                     },
                     {
                         "mes": "AGOSTO",
-                        "total": 5068568
+                        "total": 5068569
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 4890775
+                        "total": 4890776
                     },
                     {
                         "mes": "OCTUBRE",
@@ -13095,6 +13183,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2387218
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 10459
                     }
                 ]
             },
@@ -13324,7 +13416,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 3426084
+                        "total": 4253801
                     }
                 ]
             },
@@ -13430,6 +13522,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 6946921
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 40000
                     }
                 ]
             },
@@ -13878,7 +13974,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1011938
+                        "total": 2129889
                     }
                 ]
             },
@@ -14066,7 +14162,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 542840
+                        "total": 405696
                     }
                 ]
             },
@@ -14450,7 +14546,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 7820836
+                        "total": 7579203
                     }
                 ]
             },
@@ -14503,7 +14599,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 0
+                        "total": -324950
                     }
                 ]
             },
@@ -14566,6 +14662,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 552336
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 406152
                     }
                 ]
             },
@@ -14625,6 +14725,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2863556
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 241992
                     }
                 ]
             },
@@ -14661,7 +14765,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 379200
+                        "total": 284400
                     }
                 ]
             },
@@ -14727,7 +14831,7 @@
                     },
                     {
                         "mes": "ABRIL",
-                        "total": -206319
+                        "total": -206320
                     },
                     {
                         "mes": "MAYO",
@@ -14914,7 +15018,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 796800
+                        "total": 1169376
                     }
                 ]
             },
@@ -14941,6 +15045,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 8818933
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 215382
                     }
                 ]
             }
@@ -15019,7 +15127,7 @@
                     },
                     {
                         "mes": "JUNIO",
-                        "total": 12987205
+                        "total": 12987206
                     },
                     {
                         "mes": "JULIO",
@@ -15043,7 +15151,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 3474820
+                        "total": 3558967
                     }
                 ]
             },
@@ -15133,7 +15241,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 3532839
+                        "total": 4377483
                     }
                 ]
             },
@@ -15235,7 +15343,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 105814
+                        "total": 207628
                     }
                 ]
             },
@@ -15394,7 +15502,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 110010
+                        "total": 200114
                     }
                 ]
             },
@@ -15447,7 +15555,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1216315
+                        "total": 1672744
                     }
                 ]
             },
@@ -15529,19 +15637,19 @@
                     },
                     {
                         "mes": "JUNIO",
-                        "total": 9882733
+                        "total": 9882734
                     },
                     {
                         "mes": "JULIO",
-                        "total": 10112185
+                        "total": 10112186
                     },
                     {
                         "mes": "AGOSTO",
-                        "total": 10181622
+                        "total": 10181623
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 8828441
+                        "total": 8828442
                     },
                     {
                         "mes": "OCTUBRE",
@@ -15553,7 +15661,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 439768
+                        "total": 576148
                     }
                 ]
             },
@@ -15692,7 +15800,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1463173
+                        "total": 1569253
                     }
                 ]
             },
@@ -15742,6 +15850,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 155784
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 151728
                     }
                 ]
             },
@@ -15794,7 +15906,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 857148
+                        "total": 964044
                     }
                 ]
             },
@@ -15901,7 +16013,7 @@
                     },
                     {
                         "mes": "FEBRERO",
-                        "total": 23642628
+                        "total": 23642627
                     },
                     {
                         "mes": "MARZO",
@@ -15941,7 +16053,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 5550776
+                        "total": 5640618
                     }
                 ]
             },
@@ -16069,7 +16181,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 663600
+                        "total": 1042800
                     }
                 ]
             },
@@ -16176,7 +16288,7 @@
                     },
                     {
                         "mes": "OCTUBRE",
-                        "total": -6176
+                        "total": -6177
                     },
                     {
                         "mes": "NOVIEMBRE",
@@ -16197,7 +16309,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 406152
+                        "total": 1967376
                     }
                 ]
             },
@@ -16219,6 +16331,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 749109
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 120270
                     }
                 ]
             },
@@ -16351,6 +16467,10 @@
                     {
                         "mes": "OCTUBRE",
                         "total": 71700
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 71700
                     }
                 ]
             },
@@ -16414,7 +16534,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1223028
+                        "total": 1136064
                     }
                 ]
             },
@@ -16592,7 +16712,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1791427
+                        "total": 2537671
                     }
                 ]
             },
@@ -16817,7 +16937,7 @@
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 7095460
+                        "total": 7095459
                     },
                     {
                         "mes": "DICIEMBRE",
@@ -16874,7 +16994,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 266922
+                        "total": 560786
                     }
                 ]
             },
@@ -16916,6 +17036,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2011308
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 350523
                     }
                 ]
             },
@@ -16965,6 +17089,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 493392
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 71700
                     }
                 ]
             },
@@ -17017,7 +17145,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": -187536
+                        "total": -93768
                     }
                 ]
             },
@@ -17119,7 +17247,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 241204
+                        "total": 497140
                     }
                 ]
             },
@@ -17205,7 +17333,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 993861
+                        "total": 3774969
                     }
                 ]
             },
@@ -17258,7 +17386,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 228628
+                        "total": 201976
                     }
                 ]
             },
@@ -17324,7 +17452,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 317088
+                        "total": 767700
                     }
                 ]
             },
@@ -17377,7 +17505,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 203564
+                        "total": 349904
                     }
                 ]
             },
@@ -17430,7 +17558,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 343096
+                        "total": 566392
                     }
                 ]
             },
@@ -17573,7 +17701,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2073232
+                        "total": 3126730
                     }
                 ]
             },
@@ -17814,7 +17942,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 4772208
+                        "total": 4907592
                     }
                 ]
             },
@@ -17876,7 +18004,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1149450
+                        "total": 1813050
                     }
                 ]
             },
@@ -17935,7 +18063,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 70005
+                        "total": 311997
                     }
                 ]
             },
@@ -17987,7 +18115,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 6008583
+                        "total": 9691649
                     }
                 ]
             }
@@ -18079,6 +18207,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 1434292
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 40170
                     }
                 ]
             },
@@ -18127,7 +18259,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 58104
+                        "total": 143778
                     }
                 ]
             },
@@ -18189,7 +18321,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 40383
+                        "total": 80766
                     }
                 ]
             },
@@ -18218,7 +18350,7 @@
                     },
                     {
                         "mes": "JULIO",
-                        "total": 148115
+                        "total": 148116
                     },
                     {
                         "mes": "AGOSTO",
@@ -18275,7 +18407,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 2334190
+                        "total": 2334189
                     },
                     {
                         "mes": "OCTUBRE",
@@ -18287,7 +18419,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 10664
+                        "total": 21328
                     }
                 ]
             },
@@ -18476,7 +18608,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 111648
+                        "total": 140000
                     }
                 ]
             },
@@ -18493,7 +18625,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 110600
+                        "total": 114550
                     }
                 ]
             },
@@ -18542,7 +18674,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 7314042
+                        "total": 7339783
                     }
                 ]
             },
@@ -18691,7 +18823,7 @@
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 1067100
+                        "total": 1067101
                     },
                     {
                         "mes": "DICIEMBRE",
@@ -18705,6 +18837,10 @@
                     {
                         "mes": "ABRIL",
                         "total": 14920
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 83010
                     }
                 ]
             },
@@ -18804,7 +18940,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 1328314
+                        "total": 1328313
                     },
                     {
                         "mes": "OCTUBRE",
@@ -18870,7 +19006,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 20166
+                        "total": 46203
                     }
                 ]
             },
@@ -18879,11 +19015,11 @@
                 "ventas_por_mes": [
                     {
                         "mes": "ABRIL",
-                        "total": 2137754
+                        "total": 2137756
                     },
                     {
                         "mes": "MAYO",
-                        "total": 6733754
+                        "total": 6733756
                     },
                     {
                         "mes": "JUNIO",
@@ -18911,7 +19047,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 13194
+                        "total": 20138
                     }
                 ]
             },
@@ -19101,7 +19237,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 624792
+                        "total": 632230
                     }
                 ]
             },
@@ -19118,7 +19254,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 21505188
+                        "total": 21836578
                     }
                 ]
             },
@@ -19200,11 +19336,11 @@
                     },
                     {
                         "mes": "FEBRERO",
-                        "total": 1503323
+                        "total": 1503324
                     },
                     {
                         "mes": "MARZO",
-                        "total": 2156920
+                        "total": 2156921
                     },
                     {
                         "mes": "ABRIL",
@@ -19212,7 +19348,7 @@
                     },
                     {
                         "mes": "MAYO",
-                        "total": 3507759
+                        "total": 3507760
                     },
                     {
                         "mes": "JUNIO",
@@ -19240,7 +19376,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 511974
+                        "total": 1141230
                     }
                 ]
             },
@@ -19342,7 +19478,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2011036
+                        "total": 3724090
                     }
                 ]
             },
@@ -19395,7 +19531,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 808400
+                        "total": 1212600
                     }
                 ]
             },
@@ -19656,7 +19792,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1745457
+                        "total": 1937739
                     }
                 ]
             },
@@ -19706,6 +19842,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 546780
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 71700
                     }
                 ]
             },
@@ -19758,7 +19898,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 40314
+                        "total": 297794
                     }
                 ]
             },
@@ -19811,7 +19951,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2386560
+                        "total": 5182856
                     }
                 ]
             },
@@ -19864,7 +20004,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 947308
+                        "total": 1912175
                     }
                 ]
             },
@@ -19950,7 +20090,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 2354406
+                        "total": 1826046
                     }
                 ]
             },
@@ -19967,7 +20107,7 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 12721664
+                        "total": 12721665
                     },
                     {
                         "mes": "ABRIL",
@@ -20003,7 +20143,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1754960
+                        "total": 2948561
                     }
                 ]
             },
@@ -20069,7 +20209,7 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 4732718
+                        "total": 4732719
                     },
                     {
                         "mes": "ABRIL",
@@ -20102,6 +20242,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 1568402
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 237960
                     }
                 ]
             },
@@ -20154,7 +20298,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1033695
+                        "total": 1720383
                     }
                 ]
             },
@@ -20260,7 +20404,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 3027300
+                        "total": 5603412
                     }
                 ]
             },
@@ -20301,7 +20445,7 @@
                     },
                     {
                         "mes": "SEPTIEMBRE",
-                        "total": 26717698
+                        "total": 26717700
                     },
                     {
                         "mes": "OCTUBRE",
@@ -20313,7 +20457,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 6651559
+                        "total": 11467336
                     }
                 ]
             },
@@ -20633,7 +20777,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 715724
+                        "total": 1698254
                     }
                 ]
             },
@@ -20746,6 +20890,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 647928
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 1428252
                     }
                 ]
             },
@@ -20846,7 +20994,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 4734103
+                        "total": 5058731
                     }
                 ]
             },
@@ -20873,6 +21021,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2045736
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 223104
                     }
                 ]
             }
@@ -20951,7 +21103,7 @@
                     },
                     {
                         "mes": "MAYO",
-                        "total": 17246647
+                        "total": 17246648
                     },
                     {
                         "mes": "JUNIO",
@@ -20988,11 +21140,11 @@
                     },
                     {
                         "mes": "MARZO",
-                        "total": 1267286
+                        "total": 1267288
                     },
                     {
                         "mes": "ABRIL",
-                        "total": 1500698
+                        "total": 1500699
                     },
                     {
                         "mes": "MAYO",
@@ -21000,7 +21152,7 @@
                     },
                     {
                         "mes": "JUNIO",
-                        "total": 1502903
+                        "total": 1502904
                     },
                     {
                         "mes": "JULIO",
@@ -21525,7 +21677,7 @@
                     },
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 159674
+                        "total": 159675
                     }
                 ]
             },
@@ -21586,7 +21738,7 @@
                 "ventas_por_mes": [
                     {
                         "mes": "NOVIEMBRE",
-                        "total": 282144
+                        "total": 282145
                     }
                 ]
             },
@@ -21596,6 +21748,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 322711
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 292759
                     }
                 ]
             },
@@ -21728,6 +21884,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 21328
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 6943
                     }
                 ]
             },
@@ -21749,6 +21909,10 @@
                     {
                         "mes": "SEPTIEMBRE",
                         "total": 25124
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 28714
                     }
                 ]
             },
@@ -21830,7 +21994,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 272015
+                        "total": 446462
                     }
                 ]
             },
@@ -21857,6 +22021,10 @@
                     {
                         "mes": "OCTUBRE",
                         "total": 4285800
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 36063
                     }
                 ]
             },
@@ -21910,6 +22078,15 @@
                 ]
             },
             {
+                "grupo": "COMERCIALIZADORA JS PRODUCTOS SAS",
+                "ventas_por_mes": [
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 38066
+                    }
+                ]
+            },
+            {
                 "grupo": "COMESTIBLES ITALO SA",
                 "ventas_por_mes": [
                     {
@@ -21923,7 +22100,25 @@
                 "ventas_por_mes": [
                     {
                         "mes": "DICIEMBRE",
-                        "total": 30672
+                        "total": 64314
+                    }
+                ]
+            },
+            {
+                "grupo": "DS DISTRI SAMY SAS",
+                "ventas_por_mes": [
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 23738
+                    }
+                ]
+            },
+            {
+                "grupo": "INDUSTRIAS F C S.A.S - MARCHEN",
+                "ventas_por_mes": [
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 21520
                     }
                 ]
             },
@@ -22108,7 +22303,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 294279
+                        "total": 436503
                     }
                 ]
             },
@@ -22168,7 +22363,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 112453
+                        "total": 586444
                     }
                 ]
             },
@@ -22202,7 +22397,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 108222
+                        "total": 287827
                     }
                 ]
             },
@@ -22219,7 +22414,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 815400
+                        "total": 937350
                     }
                 ]
             },
@@ -22253,7 +22448,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 539689
+                        "total": 1362583
                     }
                 ]
             },
@@ -22270,7 +22465,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 557281
+                        "total": 1359971
                     }
                 ]
             },
@@ -22284,6 +22479,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 68864
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 35850
                     }
                 ]
             },
@@ -22300,7 +22499,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1446684
+                        "total": 2067324
                     }
                 ]
             },
@@ -22317,7 +22516,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 181031
+                        "total": 1117076
                     }
                 ]
             },
@@ -22334,7 +22533,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 459724
+                        "total": 759240
                     }
                 ]
             },
@@ -22351,7 +22550,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 738849
+                        "total": 3662439
                     }
                 ]
             },
@@ -22368,7 +22567,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 1562828
+                        "total": 1839656
                     }
                 ]
             },
@@ -22402,7 +22601,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 163968
+                        "total": 602988
                     }
                 ]
             },
@@ -22416,6 +22615,10 @@
                     {
                         "mes": "NOVIEMBRE",
                         "total": 2033032
+                    },
+                    {
+                        "mes": "DICIEMBRE",
+                        "total": 59900
                     }
                 ]
             },
@@ -22432,7 +22635,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 128700
+                        "total": 547128
                     }
                 ]
             },
@@ -22466,7 +22669,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 9600125
+                        "total": 13961464
                     }
                 ]
             },
@@ -22483,7 +22686,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 92216
+                        "total": 252379
                     }
                 ]
             },
@@ -22500,7 +22703,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 507711
+                        "total": 738207
                     }
                 ]
             },
@@ -22539,7 +22742,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 168384
+                        "total": 231756
                     }
                 ]
             },
@@ -22561,7 +22764,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 5911528
+                        "total": 5637876
                     }
                 ]
             },
@@ -22574,7 +22777,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 349260
+                        "total": 569952
                     }
                 ]
             },
@@ -22600,7 +22803,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 515040
+                        "total": 799440
                     }
                 ]
             },
@@ -22613,7 +22816,7 @@
                     },
                     {
                         "mes": "DICIEMBRE",
-                        "total": 74628
+                        "total": 223884
                     }
                 ]
             }
