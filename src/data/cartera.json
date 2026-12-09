@@ -16038,39 +16038,6 @@
     "habilitado": true
   },
   {
-    "id": 900486250,
-    "cliente": "SUPERMERCADOS LATINOS 1 SAS",
-    "Email": "E-Mail: summaempresarial@hotmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58712",
-    "fecha": "24/09/2026",
-    "valor": 4504213,
-    "dias": 69,
-    "habilitado": false
-  },
-  {
-    "id": 900486250,
-    "cliente": "SUPERMERCADOS LATINOS 1 SAS",
-    "Email": "E-Mail: summaempresarial@hotmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59626",
-    "fecha": "26/10/2026",
-    "valor": 5539328,
-    "dias": 37,
-    "habilitado": true
-  },
-  {
-    "id": 900486250,
-    "cliente": "SUPERMERCADOS LATINOS 1 SAS",
-    "Email": "E-Mail: summaempresarial@hotmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59627",
-    "fecha": "26/10/2026",
-    "valor": 2259571,
-    "dias": 37,
-    "habilitado": true
-  },
-  {
     "id": 900487195,
     "cliente": "SUPERMERCADOS LATINOS DE COLOMBIA SAS",
     "Email": "E-Mail: supertiendaslatinos@gmail.com",
