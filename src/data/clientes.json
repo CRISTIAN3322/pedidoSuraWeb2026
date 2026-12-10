@@ -6396,11 +6396,11 @@
         "id": 901154859,
         "nombre": "CITRUS FRUVER SAS",
         "sucursales": [{
-            "direccion": "CL 2 B 69 C 36 Nueva Marsella ",
+            "direccion": "CL 2 B 69 C 36 Villamil ",
             "vendedor": "ESTHER ANGELA SALAZAR MORA"
         },
     {
-            "direccion": "CR 69 98 24 La Alborada ",
+            "direccion": "CR 69 98 24 La Floresta",
             "vendedor": "ESTHER ANGELA SALAZAR MORA"
         },
     {
@@ -6409,6 +6409,14 @@
         },
     {
             "direccion": "CR 123 14 B 73 NG 6 Sibaté ",
+            "vendedor": "ESTHER ANGELA SALAZAR MORA"
+        },
+    {
+            "direccion": "CL 145 47 43 Prado Pinzon ",
+            "vendedor": "ESTHER ANGELA SALAZAR MORA"
+        },
+    {
+            "direccion": "CR 123 148 29 El Recodo Fontibon ",
             "vendedor": "ESTHER ANGELA SALAZAR MORA"
         }]
     },
