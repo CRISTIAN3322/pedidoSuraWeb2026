@@ -4503,17 +4503,6 @@
     "cliente": "GLADYS ARDILA POVEDA",
     "Email": "E-Mail: ardilapovedagladys@gmail.com",
     "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 59171",
-    "fecha": "09/10/2026",
-    "valor": 1176686,
-    "dias": 54,
-    "habilitado": false
-  },
-  {
-    "id": 38246976,
-    "cliente": "GLADYS ARDILA POVEDA",
-    "Email": "E-Mail: ardilapovedagladys@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
     "fac": "SURA 59885",
     "fecha": "31/10/2026",
     "valor": 1104076,
@@ -5542,17 +5531,6 @@
     "valor": 4097153,
     "dias": 2,
     "habilitado": true
-  },
-  {
-    "id": 832010731,
-    "cliente": "GRUPO COMERCIAL ANDES SA",
-    "Email": "E-Mail: facturaelectronicagca@outlook.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59022",
-    "fecha": "06/10/2026",
-    "valor": 4063427,
-    "dias": 57,
-    "habilitado": false
   },
   {
     "id": 832010731,
@@ -8248,28 +8226,6 @@
     "valor": 1657581,
     "dias": 36,
     "habilitado": true
-  },
-  {
-    "id": 900237181,
-    "cliente": "INVERSIONES Y DISTRIBUCIONES EL GUAVIO LTDA",
-    "Email": "E-Mail: invguavio@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58878",
-    "fecha": "30/09/2026",
-    "valor": 4693982,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 900237181,
-    "cliente": "INVERSIONES Y DISTRIBUCIONES EL GUAVIO LTDA",
-    "Email": "E-Mail: invguavio@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58879",
-    "fecha": "30/09/2026",
-    "valor": 1161645,
-    "dias": 63,
-    "habilitado": false
   },
   {
     "id": 902052888,
@@ -13655,33 +13611,11 @@
     "cliente": "NORBERTO SANCHEZ ROMERO",
     "Email": "E-Mail: mercafacilnorberto@gmail.com",
     "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59998",
-    "fecha": "05/11/2026",
-    "valor": 5015688,
-    "dias": 27,
-    "habilitado": true
-  },
-  {
-    "id": 11231075,
-    "cliente": "NORBERTO SANCHEZ ROMERO",
-    "Email": "E-Mail: mercafacilnorberto@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
     "fac": "SURA 60514",
     "fecha": "20/11/2026",
     "valor": 2966445,
     "dias": 12,
     "habilitado": true
-  },
-  {
-    "id": 21061902,
-    "cliente": "NUBIA JANETH MEDINA GAITAN",
-    "Email": "E-Mail: janethmedina844@gmail.com",
-    "vendedor": "YDIANA MARIA SANCHEZ JIMENEZ",
-    "fac": "SURA 59202",
-    "fecha": "13/10/2026",
-    "valor": 1072797,
-    "dias": 50,
-    "habilitado": false
   },
   {
     "id": 21061902,
@@ -15613,39 +15547,6 @@
     "cliente": "SUPERMERCADO OLIVAN SAS",
     "Email": "E-Mail: arcenio@olivansas.com",
     "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58877",
-    "fecha": "30/09/2026",
-    "valor": 6201280,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 900417042,
-    "cliente": "SUPERMERCADO OLIVAN SAS",
-    "Email": "E-Mail: arcenio@olivansas.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58885",
-    "fecha": "30/09/2026",
-    "valor": 6622606,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 900417042,
-    "cliente": "SUPERMERCADO OLIVAN SAS",
-    "Email": "E-Mail: arcenio@olivansas.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58887",
-    "fecha": "30/09/2026",
-    "valor": 1070449,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 900417042,
-    "cliente": "SUPERMERCADO OLIVAN SAS",
-    "Email": "E-Mail: arcenio@olivansas.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
     "fac": "SURA 59728",
     "fecha": "28/10/2026",
     "valor": 7674299,
@@ -16025,17 +15926,6 @@
     "valor": 4066115,
     "dias": 9,
     "habilitado": true
-  },
-  {
-    "id": 901148682,
-    "cliente": "SUPERTIENDAS Y DROGUERIAS EL GRAN PREMIER S.A.S",
-    "Email": "E-Mail: ruiztorsdistribuciones@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58881",
-    "fecha": "30/09/2026",
-    "valor": 1612267,
-    "dias": 63,
-    "habilitado": false
   },
   {
     "id": 901148682,
@@ -16794,28 +16684,6 @@
     "fecha": "20/08/2026",
     "valor": 515918,
     "dias": 104,
-    "habilitado": false
-  },
-  {
-    "id": 53050012,
-    "cliente": "YENNI ALEXANDER BAUTISTA BOCACHICA",
-    "Email": "E-Mail: yennialexa2000@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59240",
-    "fecha": "14/10/2026",
-    "valor": 157592,
-    "dias": 49,
-    "habilitado": false
-  },
-  {
-    "id": 53050012,
-    "cliente": "YENNI ALEXANDER BAUTISTA BOCACHICA",
-    "Email": "E-Mail: yennialexa2000@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59241",
-    "fecha": "14/10/2026",
-    "valor": 786950,
-    "dias": 49,
     "habilitado": false
   },
   {
