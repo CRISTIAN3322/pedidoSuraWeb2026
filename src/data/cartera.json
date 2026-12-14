@@ -6186,17 +6186,6 @@
     "cliente": "HIPERMERCADOS EDEN SAS",
     "Email": "E-Mail: hipermercadoseden@gmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59215",
-    "fecha": "13/10/2026",
-    "valor": 4088511,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 901149388,
-    "cliente": "HIPERMERCADOS EDEN SAS",
-    "Email": "E-Mail: hipermercadoseden@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 59619",
     "fecha": "26/10/2026",
     "valor": 5207329,
