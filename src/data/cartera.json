@@ -627,28 +627,6 @@
     "habilitado": false
   },
   {
-    "id": 19490387,
-    "cliente": "ALVARO SANCHEZ ROBAYO",
-    "Email": "E-Mail: alvaro19sanchez62@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59726",
-    "fecha": "28/10/2026",
-    "valor": 507606,
-    "dias": 48,
-    "habilitado": false
-  },
-  {
-    "id": 19490387,
-    "cliente": "ALVARO SANCHEZ ROBAYO",
-    "Email": "E-Mail: alvaro19sanchez62@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 60019",
-    "fecha": "05/11/2026",
-    "valor": 805856,
-    "dias": 40,
-    "habilitado": true
-  },
-  {
     "id": 52166995,
     "cliente": "ANA BELSU AVENDANO AVENDANO",
     "Email": "E-Mail: anabelsuavendano2020@gmail.com",
@@ -757,39 +735,6 @@
     "valor": 828743,
     "dias": 5,
     "habilitado": true
-  },
-  {
-    "id": 30389199,
-    "cliente": "ANGELA PATRICIA BARRIOS CASTIBLANCO",
-    "Email": "E-Mail: facturacionchela49@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58902",
-    "fecha": "30/09/2026",
-    "valor": 85480,
-    "dias": 76,
-    "habilitado": false
-  },
-  {
-    "id": 30389199,
-    "cliente": "ANGELA PATRICIA BARRIOS CASTIBLANCO",
-    "Email": "E-Mail: facturacionchela49@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 58903",
-    "fecha": "30/09/2026",
-    "valor": 1215074,
-    "dias": 76,
-    "habilitado": false
-  },
-  {
-    "id": 30389199,
-    "cliente": "ANGELA PATRICIA BARRIOS CASTIBLANCO",
-    "Email": "E-Mail: facturacionchela49@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59264",
-    "fecha": "15/10/2026",
-    "valor": 1494771,
-    "dias": 61,
-    "habilitado": false
   },
   {
     "id": 52754457,
@@ -932,7 +877,7 @@
     "fecha": "23/09/2026",
     "valor": 3040212,
     "dias": 83,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -943,7 +888,7 @@
     "fecha": "24/09/2026",
     "valor": 3284915,
     "dias": 82,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -954,7 +899,7 @@
     "fecha": "24/09/2026",
     "valor": 296643,
     "dias": 82,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -965,7 +910,7 @@
     "fecha": "30/09/2026",
     "valor": 924609,
     "dias": 76,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -976,7 +921,7 @@
     "fecha": "28/10/2026",
     "valor": 3438161,
     "dias": 48,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79713555,
@@ -4184,39 +4129,6 @@
     "cliente": "FABIAN ANDRES GUERRERO BUITRAGO",
     "Email": "E-Mail: supertiendasdelvallefg@gmail.com",
     "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 58920",
-    "fecha": "30/09/2026",
-    "valor": 3198777,
-    "dias": 76,
-    "habilitado": false
-  },
-  {
-    "id": 1013641080,
-    "cliente": "FABIAN ANDRES GUERRERO BUITRAGO",
-    "Email": "E-Mail: supertiendasdelvallefg@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59784",
-    "fecha": "29/10/2026",
-    "valor": 1646088,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1013641080,
-    "cliente": "FABIAN ANDRES GUERRERO BUITRAGO",
-    "Email": "E-Mail: supertiendasdelvallefg@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59786",
-    "fecha": "29/10/2026",
-    "valor": 1856332,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1013641080,
-    "cliente": "FABIAN ANDRES GUERRERO BUITRAGO",
-    "Email": "E-Mail: supertiendasdelvallefg@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
     "fac": "SURA 59914",
     "fecha": "31/10/2026",
     "valor": 2800000,
@@ -4232,17 +4144,6 @@
     "fecha": "04/11/2026",
     "valor": 1005381,
     "dias": 41,
-    "habilitado": true
-  },
-  {
-    "id": 1013641080,
-    "cliente": "FABIAN ANDRES GUERRERO BUITRAGO",
-    "Email": "E-Mail: supertiendasdelvallefg@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 60262",
-    "fecha": "12/11/2026",
-    "valor": 94800,
-    "dias": 33,
     "habilitado": true
   },
   {
@@ -4298,28 +4199,6 @@
     "fecha": "31/10/2026",
     "valor": 210433,
     "dias": 45,
-    "habilitado": true
-  },
-  {
-    "id": 1033710359,
-    "cliente": "FABIO ANDRES GUTIERREZ MORA",
-    "Email": "E-Mail: djgutierrz@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59792",
-    "fecha": "29/10/2026",
-    "valor": 843374,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1033710359,
-    "cliente": "FABIO ANDRES GUTIERREZ MORA",
-    "Email": "E-Mail: djgutierrz@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 60670",
-    "fecha": "25/11/2026",
-    "valor": 189600,
-    "dias": 20,
     "habilitado": true
   },
   {
@@ -16013,39 +15892,6 @@
     "fecha": "23/10/2026",
     "valor": 3883845,
     "dias": 53,
-    "habilitado": false
-  },
-  {
-    "id": 13615703,
-    "cliente": "RICARDO REYES PAEZ",
-    "Email": "E-Mail: naskian16@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59654",
-    "fecha": "26/10/2026",
-    "valor": 514947,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 13615703,
-    "cliente": "RICARDO REYES PAEZ",
-    "Email": "E-Mail: naskian16@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59655",
-    "fecha": "26/10/2026",
-    "valor": 315183,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 13615703,
-    "cliente": "RICARDO REYES PAEZ",
-    "Email": "E-Mail: naskian16@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59657",
-    "fecha": "26/10/2026",
-    "valor": 1546009,
-    "dias": 50,
     "habilitado": false
   },
   {
