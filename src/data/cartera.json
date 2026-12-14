@@ -2417,7 +2417,7 @@
     "fecha": "07/09/2026",
     "valor": 11621889,
     "dias": 86,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901387019,
@@ -2428,7 +2428,7 @@
     "fecha": "11/09/2026",
     "valor": 868012,
     "dias": 82,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901387019,
