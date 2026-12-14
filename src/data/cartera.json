@@ -6472,17 +6472,6 @@
     "cliente": "GRUPO VADEL SAS",
     "Email": "E-Mail: gerencia@colsitiendas.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59623",
-    "fecha": "26/10/2026",
-    "valor": 561068,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 901608815,
-    "cliente": "GRUPO VADEL SAS",
-    "Email": "E-Mail: gerencia@colsitiendas.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 60147",
     "fecha": "11/11/2026",
     "valor": 1644706,
@@ -9381,28 +9370,6 @@
     "valor": 1379018,
     "dias": 1,
     "habilitado": true
-  },
-  {
-    "id": 79669468,
-    "cliente": "IVAN ANTONIO GARCIA CABEZAS",
-    "Email": "E-Mail: merquefull.facturacion@outlook.es",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59428",
-    "fecha": "21/10/2026",
-    "valor": 126073,
-    "dias": 55,
-    "habilitado": false
-  },
-  {
-    "id": 79669468,
-    "cliente": "IVAN ANTONIO GARCIA CABEZAS",
-    "Email": "E-Mail: merquefull.facturacion@outlook.es",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59429",
-    "fecha": "21/10/2026",
-    "valor": 520761,
-    "dias": 55,
-    "habilitado": false
   },
   {
     "id": 79669468,
