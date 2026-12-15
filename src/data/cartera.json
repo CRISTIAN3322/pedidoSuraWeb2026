@@ -6600,28 +6600,6 @@
     "habilitado": true
   },
   {
-    "id": 91106954,
-    "cliente": "HENRY RUIZ FRANCO",
-    "Email": "E-Mail: supermercadoscompremax@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59630",
-    "fecha": "26/10/2026",
-    "valor": 2931991,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 91106954,
-    "cliente": "HENRY RUIZ FRANCO",
-    "Email": "E-Mail: supermercadoscompremax@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59631",
-    "fecha": "26/10/2026",
-    "valor": 315183,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
     "id": 15989475,
     "cliente": "HERNAN ALBEIRO FRANCO CARDONA",
     "Email": "E-Mail: autoserviciosupermil@gmail.com",
