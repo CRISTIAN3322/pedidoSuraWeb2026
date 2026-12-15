@@ -8767,17 +8767,6 @@
     "habilitado": true
   },
   {
-    "id": 902024565,
-    "cliente": "INVERSIONES M.A.R.A SAS",
-    "Email": "E-Mail: facturacioninversionesmara@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58717",
-    "fecha": "24/09/2026",
-    "valor": 2072185,
-    "dias": 82,
-    "habilitado": false
-  },
-  {
     "id": 900793046,
     "cliente": "INVERSIONES MARTINEZ FRUTIMAX SAS",
     "Email": "E-Mail: frutimax.avcali@hotmail.com",
@@ -16454,17 +16443,6 @@
     "valor": 1403514,
     "dias": 18,
     "habilitado": true
-  },
-  {
-    "id": 5766659,
-    "cliente": "SEGUNDO PARDO OJEDA",
-    "Email": "E-Mail: segundopardoojeda@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 58897",
-    "fecha": "30/09/2026",
-    "valor": 802189,
-    "dias": 76,
-    "habilitado": false
   },
   {
     "id": 5766659,
