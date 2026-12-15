@@ -7274,45 +7274,12 @@
     "id": 901451192,
     "cliente": "INVERSIONES BNC S.A.S",
     "Email": "E-Mail: frutyverdurascasabana@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58939",
-    "fecha": "30/09/2026",
-    "valor": 1071258,
-    "dias": 76,
-    "habilitado": false
-  },
-  {
-    "id": 901451192,
-    "cliente": "INVERSIONES BNC S.A.S",
-    "Email": "E-Mail: frutyverdurascasabana@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 60315",
-    "fecha": "13/11/2026",
-    "valor": 1468558,
-    "dias": 32,
-    "habilitado": true
-  },
-  {
-    "id": 901451192,
-    "cliente": "INVERSIONES BNC S.A.S",
-    "Email": "E-Mail: frutyverdurascasabana@gmail.com",
     "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
     "fac": "SURA 61299",
     "fecha": "11/12/2026",
     "valor": 1987676,
     "dias": 4,
     "habilitado": true
-  },
-  {
-    "id": 900073355,
-    "cliente": "INVERSIONES CORNEJO RUIZ LTDA",
-    "Email": "E-Mail: invcr@yahoo.es",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59775",
-    "fecha": "29/10/2026",
-    "valor": 335664,
-    "dias": 47,
-    "habilitado": false
   },
   {
     "id": 901689476,
