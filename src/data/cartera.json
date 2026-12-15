@@ -4359,17 +4359,6 @@
     "id": 11409492,
     "cliente": "FIDOLO CUBILLOS DELGADO",
     "Email": "E-Mail: cooratiendas228@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59114",
-    "fecha": "08/10/2026",
-    "valor": 4336088,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 11409492,
-    "cliente": "FIDOLO CUBILLOS DELGADO",
-    "Email": "E-Mail: cooratiendas228@gmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 59828",
     "fecha": "31/10/2026",
@@ -4386,17 +4375,6 @@
     "fecha": "31/10/2026",
     "valor": 2471471,
     "dias": 45,
-    "habilitado": true
-  },
-  {
-    "id": 11409492,
-    "cliente": "FIDOLO CUBILLOS DELGADO",
-    "Email": "E-Mail: cooratiendas228@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59966",
-    "fecha": "05/11/2026",
-    "valor": 3805497,
-    "dias": 40,
     "habilitado": true
   },
   {
