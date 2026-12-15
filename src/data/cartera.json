@@ -8771,28 +8771,6 @@
     "cliente": "INVERSIONES RED GG SAS",
     "Email": "E-Mail: carteracomunal187@gmail.com",
     "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59577",
-    "fecha": "23/10/2026",
-    "valor": 3876097,
-    "dias": 53,
-    "habilitado": false
-  },
-  {
-    "id": 901271958,
-    "cliente": "INVERSIONES RED GG SAS",
-    "Email": "E-Mail: carteracomunal187@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59580",
-    "fecha": "23/10/2026",
-    "valor": 210740,
-    "dias": 53,
-    "habilitado": false
-  },
-  {
-    "id": 901271958,
-    "cliente": "INVERSIONES RED GG SAS",
-    "Email": "E-Mail: carteracomunal187@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
     "fac": "SURA 59674",
     "fecha": "27/10/2026",
     "valor": 502529,
@@ -9051,17 +9029,6 @@
     "valor": 15178891,
     "dias": 5,
     "habilitado": true
-  },
-  {
-    "id": 900570251,
-    "cliente": "INVERSIONES VICPAG SAS",
-    "Email": "E-Mail: inversionesvicpag.facturacionelectronica@outlook.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59675",
-    "fecha": "27/10/2026",
-    "valor": 1657581,
-    "dias": 49,
-    "habilitado": false
   },
   {
     "id": 902052888,
