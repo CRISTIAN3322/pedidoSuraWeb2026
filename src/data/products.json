@@ -3431,7 +3431,7 @@
     "unidad": "unidad",
     "despacho": 1,
     "proveedor": "BODEGAS CASA DEL RHIN ZF SAS",
-    "activo": false
+    "activo": true
   },
   {
     "id": 203,
@@ -3499,7 +3499,7 @@
     "unidad": "unidad",
     "despacho": 1,
     "proveedor": "BODEGAS CASA DEL RHIN ZF SAS",
-    "activo": false
+    "activo": true
   },
   {
     "id": 207,
