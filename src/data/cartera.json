@@ -2764,17 +2764,6 @@
     "id": 901312259,
     "cliente": "COMMUNAL INVESTMENTS SAS",
     "Email": "E-Mail: supertiendas.comunal@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59777",
-    "fecha": "29/10/2026",
-    "valor": 1736870,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 901312259,
-    "cliente": "COMMUNAL INVESTMENTS SAS",
-    "Email": "E-Mail: supertiendas.comunal@gmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 60067",
     "fecha": "09/11/2026",
@@ -2812,17 +2801,6 @@
     "fac": "SURA 60070",
     "fecha": "09/11/2026",
     "valor": 698086,
-    "dias": 36,
-    "habilitado": true
-  },
-  {
-    "id": 901312259,
-    "cliente": "COMMUNAL INVESTMENTS SAS",
-    "Email": "E-Mail: supertiendas.comunal@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 60122",
-    "fecha": "09/11/2026",
-    "valor": 3667396,
     "dias": 36,
     "habilitado": true
   },
@@ -10904,39 +10882,6 @@
     "id": 901789779,
     "cliente": "K.D. INVESTMENTS SAS",
     "Email": "E-Mail: info.kdinversiones@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59308",
-    "fecha": "16/10/2026",
-    "valor": 567462,
-    "dias": 60,
-    "habilitado": false
-  },
-  {
-    "id": 901789779,
-    "cliente": "K.D. INVESTMENTS SAS",
-    "Email": "E-Mail: info.kdinversiones@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59868",
-    "fecha": "31/10/2026",
-    "valor": 375336,
-    "dias": 45,
-    "habilitado": true
-  },
-  {
-    "id": 901789779,
-    "cliente": "K.D. INVESTMENTS SAS",
-    "Email": "E-Mail: info.kdinversiones@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 60474",
-    "fecha": "20/11/2026",
-    "valor": 1208221,
-    "dias": 25,
-    "habilitado": true
-  },
-  {
-    "id": 901789779,
-    "cliente": "K.D. INVESTMENTS SAS",
-    "Email": "E-Mail: info.kdinversiones@gmail.com",
     "vendedor": "CONSUELO MUÑOZ",
     "fac": "SURA 61309",
     "fecha": "11/12/2026",
@@ -17565,17 +17510,6 @@
     "valor": 4425565,
     "dias": 15,
     "habilitado": true
-  },
-  {
-    "id": 79811106,
-    "cliente": "VICTOR HUGO NIETO PRIETO",
-    "Email": "E-Mail: nvictor20.h@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59789",
-    "fecha": "29/10/2026",
-    "valor": 2457505,
-    "dias": 47,
-    "habilitado": false
   },
   {
     "id": 79811106,
