@@ -15738,7 +15738,7 @@
     "fecha": "23/10/2026",
     "valor": 4073323,
     "dias": 53,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79758621,
@@ -15749,7 +15749,7 @@
     "fecha": "23/10/2026",
     "valor": 1420591,
     "dias": 53,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 79758621,
