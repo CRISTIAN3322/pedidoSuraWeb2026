@@ -4694,7 +4694,7 @@
     "fecha": "27/08/2026",
     "valor": 84152,
     "dias": 110,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 1069727373,
@@ -6619,17 +6619,6 @@
     "fecha": "29/10/2026",
     "valor": 1044808,
     "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 1074128084,
-    "cliente": "HERNAN RAMIRO MEDINA GUTIERREZ",
-    "Email": "E-Mail: hernanmedina86@hotmail.es",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59053",
-    "fecha": "07/10/2026",
-    "valor": 3758197,
-    "dias": 69,
     "habilitado": false
   },
   {
