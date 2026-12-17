@@ -9199,17 +9199,6 @@
     "id": 80002112,
     "cliente": "JAVIER MAURICIO ORTIZ CAGUEÑAS",
     "Email": "E-Mail: almacenlosandesjyd@gmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59224",
-    "fecha": "13/10/2026",
-    "valor": 522659,
-    "dias": 63,
-    "habilitado": false
-  },
-  {
-    "id": 80002112,
-    "cliente": "JAVIER MAURICIO ORTIZ CAGUEÑAS",
-    "Email": "E-Mail: almacenlosandesjyd@gmail.com",
     "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
     "fac": "SURA 60013",
     "fecha": "05/11/2026",
@@ -12472,17 +12461,6 @@
     "valor": 506702,
     "dias": 8,
     "habilitado": true
-  },
-  {
-    "id": 41751247,
-    "cliente": "MARINA HERNANDEZ PARRADO",
-    "Email": "E-Mail: marina.h38@hotmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59037",
-    "fecha": "07/10/2026",
-    "valor": 1391613,
-    "dias": 69,
-    "habilitado": false
   },
   {
     "id": 20851645,
