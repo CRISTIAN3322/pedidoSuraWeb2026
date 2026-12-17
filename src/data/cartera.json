@@ -12720,17 +12720,6 @@
     "cliente": "MERCACENTRO SAS",
     "Email": "E-Mail: contabilidad@mercacentrosas.com",
     "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 59685",
-    "fecha": "27/10/2026",
-    "valor": 5818218,
-    "dias": 49,
-    "habilitado": false
-  },
-  {
-    "id": 800252176,
-    "cliente": "MERCACENTRO SAS",
-    "Email": "E-Mail: contabilidad@mercacentrosas.com",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
     "fac": "SURA 61256",
     "fecha": "10/12/2026",
     "valor": 3294709,
