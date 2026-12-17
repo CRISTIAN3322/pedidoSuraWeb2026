@@ -5988,17 +5988,6 @@
     "cliente": "GRUPO EMPRESARIAL PAEZ GONZALEZ S A S",
     "Email": "E-Mail: grupopagosas@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59622",
-    "fecha": "26/10/2026",
-    "valor": 1066379,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 901994614,
-    "cliente": "GRUPO EMPRESARIAL PAEZ GONZALEZ S A S",
-    "Email": "E-Mail: grupopagosas@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 60453",
     "fecha": "20/11/2026",
     "valor": 849314,
@@ -10426,17 +10415,6 @@
     "valor": 3960884,
     "dias": 6,
     "habilitado": true
-  },
-  {
-    "id": 79653780,
-    "cliente": "JUAN CARLOS CARRILLO",
-    "Email": "E-Mail: yiyo.carrillo@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59509",
-    "fecha": "23/10/2026",
-    "valor": 2336804,
-    "dias": 53,
-    "habilitado": false
   },
   {
     "id": 80501454,
@@ -16553,61 +16531,6 @@
     "valor": 800299,
     "dias": 1,
     "habilitado": true
-  },
-  {
-    "id": 830508860,
-    "cliente": "SUPERMERCADOS ECO S A S",
-    "Email": "E-Mail: supereco.facturacionelectronica@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 58349",
-    "fecha": "14/09/2026",
-    "valor": 348608,
-    "dias": 92,
-    "habilitado": false
-  },
-  {
-    "id": 830508860,
-    "cliente": "SUPERMERCADOS ECO S A S",
-    "Email": "E-Mail: supereco.facturacionelectronica@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59093",
-    "fecha": "08/10/2026",
-    "valor": 958353,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 830508860,
-    "cliente": "SUPERMERCADOS ECO S A S",
-    "Email": "E-Mail: supereco.facturacionelectronica@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59094",
-    "fecha": "08/10/2026",
-    "valor": 719536,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 830508860,
-    "cliente": "SUPERMERCADOS ECO S A S",
-    "Email": "E-Mail: supereco.facturacionelectronica@gmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59095",
-    "fecha": "08/10/2026",
-    "valor": 445919,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 830508860,
-    "cliente": "SUPERMERCADOS ECO S A S",
-    "Email": "E-Mail: supereco.facturacionelectronica@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59402",
-    "fecha": "20/10/2026",
-    "valor": 407902,
-    "dias": 56,
-    "habilitado": false
   },
   {
     "id": 900486250,
