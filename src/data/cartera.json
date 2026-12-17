@@ -2618,39 +2618,6 @@
     "habilitado": true
   },
   {
-    "id": 900142522,
-    "cliente": "COMERCIALIZADORA LIRIFERCH SAS",
-    "Email": "E-Mail: comerliriferch@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58709",
-    "fecha": "24/09/2026",
-    "valor": 182044,
-    "dias": 82,
-    "habilitado": false
-  },
-  {
-    "id": 900142522,
-    "cliente": "COMERCIALIZADORA LIRIFERCH SAS",
-    "Email": "E-Mail: comerliriferch@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59774",
-    "fecha": "29/10/2026",
-    "valor": 703307,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
-    "id": 900142522,
-    "cliente": "COMERCIALIZADORA LIRIFERCH SAS",
-    "Email": "E-Mail: comerliriferch@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59776",
-    "fecha": "29/10/2026",
-    "valor": 2447243,
-    "dias": 47,
-    "habilitado": false
-  },
-  {
     "id": 900571281,
     "cliente": "COMERCIALIZADORA MERCA SOCIAL S.A.S",
     "Email": "E-Mail: mercasbarrancas@gmail.com",
@@ -6674,7 +6641,7 @@
     "fecha": "29/10/2026",
     "valor": 1693978,
     "dias": 47,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 19358282,
