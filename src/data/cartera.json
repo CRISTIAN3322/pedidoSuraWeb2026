@@ -12746,7 +12746,7 @@
     "fecha": "24/07/2026",
     "valor": 396270,
     "dias": 144,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 800106774,
@@ -12757,7 +12757,7 @@
     "fecha": "04/09/2026",
     "valor": 22191,
     "dias": 102,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 900495748,
