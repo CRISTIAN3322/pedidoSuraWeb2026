@@ -8822,28 +8822,6 @@
     "habilitado": true
   },
   {
-    "id": 900715498,
-    "cliente": "INVERSIONES SHOP RITE SAS",
-    "Email": "E-Mail: cooratiendas371@hotmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59523",
-    "fecha": "23/10/2026",
-    "valor": 4605465,
-    "dias": 53,
-    "habilitado": false
-  },
-  {
-    "id": 900715498,
-    "cliente": "INVERSIONES SHOP RITE SAS",
-    "Email": "E-Mail: cooratiendas371@hotmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 60213",
-    "fecha": "11/11/2026",
-    "valor": 6587087,
-    "dias": 34,
-    "habilitado": true
-  },
-  {
     "id": 800205713,
     "cliente": "INVERSIONES VARGAS OTELO S.A.S",
     "Email": "E-Mail: contacto@supermercadoanapoima.com",
@@ -14964,17 +14942,6 @@
     "cliente": "PAOLA ANDREA LOZANO",
     "Email": "E-Mail: krlosrojas1982@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59450",
-    "fecha": "21/10/2026",
-    "valor": 4344503,
-    "dias": 55,
-    "habilitado": false
-  },
-  {
-    "id": 52735738,
-    "cliente": "PAOLA ANDREA LOZANO",
-    "Email": "E-Mail: krlosrojas1982@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 61016",
     "fecha": "04/12/2026",
     "valor": 2614127,
@@ -15551,28 +15518,6 @@
     "fecha": "27/11/2026",
     "valor": 3013303,
     "dias": 18,
-    "habilitado": true
-  },
-  {
-    "id": 17636895,
-    "cliente": "ROOSEBETT CASTELLANOS MORENO",
-    "Email": "E-Mail: rapitiendascampeon@gmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59869",
-    "fecha": "31/10/2026",
-    "valor": 3208471,
-    "dias": 45,
-    "habilitado": true
-  },
-  {
-    "id": 17636895,
-    "cliente": "ROOSEBETT CASTELLANOS MORENO",
-    "Email": "E-Mail: rapitiendascampeon@gmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59870",
-    "fecha": "31/10/2026",
-    "valor": 3334566,
-    "dias": 45,
     "habilitado": true
   },
   {
