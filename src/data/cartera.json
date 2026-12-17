@@ -7719,7 +7719,7 @@
     "fecha": "07/10/2026",
     "valor": 530717,
     "dias": 69,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7730,7 +7730,7 @@
     "fecha": "08/10/2026",
     "valor": 1721528,
     "dias": 68,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7741,7 +7741,7 @@
     "fecha": "08/10/2026",
     "valor": 294388,
     "dias": 68,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7752,7 +7752,7 @@
     "fecha": "08/10/2026",
     "valor": 602309,
     "dias": 68,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7763,7 +7763,7 @@
     "fecha": "08/10/2026",
     "valor": 210700,
     "dias": 68,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7774,7 +7774,7 @@
     "fecha": "19/10/2026",
     "valor": 200680,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7785,7 +7785,7 @@
     "fecha": "19/10/2026",
     "valor": 247269,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7796,7 +7796,7 @@
     "fecha": "19/10/2026",
     "valor": 620632,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7807,7 +7807,7 @@
     "fecha": "19/10/2026",
     "valor": 681094,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7818,7 +7818,7 @@
     "fecha": "19/10/2026",
     "valor": 304091,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7829,7 +7829,7 @@
     "fecha": "27/10/2026",
     "valor": 639907,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7840,7 +7840,7 @@
     "fecha": "27/10/2026",
     "valor": 608623,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7851,7 +7851,7 @@
     "fecha": "27/10/2026",
     "valor": 231960,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7862,7 +7862,7 @@
     "fecha": "27/10/2026",
     "valor": 1260451,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7873,7 +7873,7 @@
     "fecha": "27/10/2026",
     "valor": 200488,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7884,7 +7884,7 @@
     "fecha": "27/10/2026",
     "valor": 404831,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7895,7 +7895,7 @@
     "fecha": "27/10/2026",
     "valor": 328047,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7906,7 +7906,7 @@
     "fecha": "27/10/2026",
     "valor": 814580,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -7917,7 +7917,7 @@
     "fecha": "27/10/2026",
     "valor": 263936,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901766468,
@@ -8181,7 +8181,7 @@
     "fecha": "02/10/2026",
     "valor": 2859961,
     "dias": 74,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8192,7 +8192,7 @@
     "fecha": "02/10/2026",
     "valor": 679905,
     "dias": 74,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8203,7 +8203,7 @@
     "fecha": "19/10/2026",
     "valor": 906530,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8214,7 +8214,7 @@
     "fecha": "19/10/2026",
     "valor": 2157042,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8225,7 +8225,7 @@
     "fecha": "19/10/2026",
     "valor": 1109471,
     "dias": 57,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8236,7 +8236,7 @@
     "fecha": "26/10/2026",
     "valor": 404446,
     "dias": 50,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8247,7 +8247,7 @@
     "fecha": "27/10/2026",
     "valor": 148923,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8258,7 +8258,7 @@
     "fecha": "27/10/2026",
     "valor": 772850,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
@@ -8269,7 +8269,7 @@
     "fecha": "27/10/2026",
     "valor": 216618,
     "dias": 49,
-    "habilitado": false
+    "habilitado": true
   },
   {
     "id": 901767801,
