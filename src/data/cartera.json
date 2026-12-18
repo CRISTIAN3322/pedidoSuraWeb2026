@@ -605,28 +605,6 @@
     "habilitado": true
   },
   {
-    "id": 900334641,
-    "cliente": "ALMACENES LLEVE MAS SAS",
-    "Email": "E-Mail: almacenesllevemas@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59334",
-    "fecha": "19/10/2026",
-    "valor": 3199443,
-    "dias": 57,
-    "habilitado": false
-  },
-  {
-    "id": 900334641,
-    "cliente": "ALMACENES LLEVE MAS SAS",
-    "Email": "E-Mail: almacenesllevemas@hotmail.com",
-    "vendedor": "YENY MARIBEL MONROY PATIÑO",
-    "fac": "SURA 59335",
-    "fecha": "19/10/2026",
-    "valor": 691066,
-    "dias": 57,
-    "habilitado": false
-  },
-  {
     "id": 52166995,
     "cliente": "ANA BELSU AVENDANO AVENDANO",
     "Email": "E-Mail: anabelsuavendano2020@gmail.com",
