@@ -12522,17 +12522,6 @@
     "cliente": "MAURICIO GARZON OLIVARES",
     "Email": "E-Mail: 3082327@recepcion.alegra.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59618",
-    "fecha": "26/10/2026",
-    "valor": 706438,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 3082327,
-    "cliente": "MAURICIO GARZON OLIVARES",
-    "Email": "E-Mail: 3082327@recepcion.alegra.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 60372",
     "fecha": "17/11/2026",
     "valor": 1827087,
