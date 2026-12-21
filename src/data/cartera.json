@@ -880,17 +880,6 @@
     "habilitado": true
   },
   {
-    "id": 11413551,
-    "cliente": "ARIEL GUTIERREZ CUBILLOS",
-    "Email": "E-Mail: arielgutierrezcubillos@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59556",
-    "fecha": "23/10/2026",
-    "valor": 2238897,
-    "dias": 58,
-    "habilitado": false
-  },
-  {
     "id": 80902913,
     "cliente": "ARLEY MORENO MAYORGA",
     "Email": "E-Mail: autopopularaa@outlook.es",
@@ -2737,39 +2726,6 @@
     "valor": 223336,
     "dias": 5,
     "habilitado": true
-  },
-  {
-    "id": 72325341,
-    "cliente": "CIRO ANTONIO MORENO SOLER",
-    "Email": "E-Mail: mercafacilgarces@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59192",
-    "fecha": "13/10/2026",
-    "valor": 1343094,
-    "dias": 68,
-    "habilitado": false
-  },
-  {
-    "id": 72325341,
-    "cliente": "CIRO ANTONIO MORENO SOLER",
-    "Email": "E-Mail: mercafacilgarces@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59399",
-    "fecha": "20/10/2026",
-    "valor": 1453485,
-    "dias": 61,
-    "habilitado": false
-  },
-  {
-    "id": 72325341,
-    "cliente": "CIRO ANTONIO MORENO SOLER",
-    "Email": "E-Mail: mercafacilgarces@gmail.com",
-    "vendedor": "DIANA MARCELA BERMUDEZ SERRANO",
-    "fac": "SURA 59735",
-    "fecha": "28/10/2026",
-    "valor": 1263442,
-    "dias": 53,
-    "habilitado": false
   },
   {
     "id": 72325341,
@@ -11036,7 +10992,7 @@
     "id": 79584509,
     "cliente": "JOSE URIEL RESTREPO QUIROGA",
     "Email": "E-Mail: merkcentro2000@gmail.com",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
+    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 59612",
     "fecha": "26/10/2026",
     "valor": 1305947,
@@ -18896,17 +18852,6 @@
     "valor": 346541,
     "dias": 10,
     "habilitado": true
-  },
-  {
-    "id": 6776472,
-    "cliente": "TITO RAFAEL ECHEVERRIA CATIVE",
-    "Email": "E-Mail: autoservicio_lideres_express@outlook.es",
-    "vendedor": "BERENICE HERMINDA MUÑOZ MONDRAGON",
-    "fac": "SURA 59716",
-    "fecha": "28/10/2026",
-    "valor": 1172228,
-    "dias": 53,
-    "habilitado": false
   },
   {
     "id": 6776472,
