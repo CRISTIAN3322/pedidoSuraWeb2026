@@ -19490,16 +19490,5 @@
     "valor": 2748456,
     "dias": 58,
     "habilitado": false
-  },
-  {
-    "id": 860532244,
-    "cliente": "ZULUAGA & SOTO SAS",
-    "Email": "E-Mail: facturacionelectronica3@zuluagaysoto.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 57833",
-    "fecha": "26/08/2026",
-    "valor": 38602,
-    "dias": 116,
-    "habilitado": false
   }
 ]
