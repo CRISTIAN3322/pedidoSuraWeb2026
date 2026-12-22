@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import styles from './CuentaRegresivaCierre.module.css';
 
 // 22 de diciembre de 2026 a las 24:00 en America/Bogota (UTC-5, sin horario de verano).
-const CIERRE_MS = new Date('2026-12-23T00:00:00-05:00').getTime();
+const CIERRE_MS = new Date('2026-12-22T16:00:00-05:00').getTime();
 
 function calcularRestante(ahora = Date.now()) {
     const diferencia = Math.max(0, CIERRE_MS - ahora);
