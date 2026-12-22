@@ -407,17 +407,6 @@
     "habilitado": true
   },
   {
-    "id": 1016070394,
-    "cliente": "ALEIDA PAOLA CASTELLANOS AGUDELO",
-    "Email": "E-Mail: ALEIACASTELLANO13@HOTMAIL.COM",
-    "vendedor": "YEIMY LUCELY MEDINA FRANCO",
-    "fac": "SURA 59341",
-    "fecha": "19/10/2026",
-    "valor": 100636,
-    "dias": 62,
-    "habilitado": false
-  },
-  {
     "id": 1023885126,
     "cliente": "ALEJANDRO GONZALEZ CALDERON",
     "Email": "E-Mail: supermercadogranadinoag@gmail.com",
@@ -12042,28 +12031,6 @@
     "fecha": "18/12/2026",
     "valor": 457795,
     "dias": 2,
-    "habilitado": true
-  },
-  {
-    "id": 20700539,
-    "cliente": "LIDA CONSTANZA CARRASQUILLA ROJAS",
-    "Email": "E-Mail: lidacarrasquilla@hotmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59169",
-    "fecha": "09/10/2026",
-    "valor": 321895,
-    "dias": 72,
-    "habilitado": false
-  },
-  {
-    "id": 20700539,
-    "cliente": "LIDA CONSTANZA CARRASQUILLA ROJAS",
-    "Email": "E-Mail: lidacarrasquilla@hotmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 60402",
-    "fecha": "18/11/2026",
-    "valor": 822142,
-    "dias": 32,
     "habilitado": true
   },
   {
