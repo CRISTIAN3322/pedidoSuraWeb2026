@@ -7385,39 +7385,6 @@
     "cliente": "INVERSIONES AHORRAMAX A&G SAS",
     "Email": "E-Mail: albert11721@gmail.com",
     "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59471",
-    "fecha": "23/10/2026",
-    "valor": 2535654,
-    "dias": 58,
-    "habilitado": false
-  },
-  {
-    "id": 901886395,
-    "cliente": "INVERSIONES AHORRAMAX A&G SAS",
-    "Email": "E-Mail: albert11721@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 60421",
-    "fecha": "20/11/2026",
-    "valor": 5517867,
-    "dias": 30,
-    "habilitado": true
-  },
-  {
-    "id": 901886395,
-    "cliente": "INVERSIONES AHORRAMAX A&G SAS",
-    "Email": "E-Mail: albert11721@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 60423",
-    "fecha": "20/11/2026",
-    "valor": 1120758,
-    "dias": 30,
-    "habilitado": true
-  },
-  {
-    "id": 901886395,
-    "cliente": "INVERSIONES AHORRAMAX A&G SAS",
-    "Email": "E-Mail: albert11721@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
     "fac": "SURA 61323",
     "fecha": "11/12/2026",
     "valor": 1220498,
@@ -10613,28 +10580,6 @@
     "valor": 1037374,
     "dias": 6,
     "habilitado": true
-  },
-  {
-    "id": 74439272,
-    "cliente": "JOSE BERNABE PAEZ AVENDAÑO",
-    "Email": "E-Mail: mercadospaez@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59448",
-    "fecha": "21/10/2026",
-    "valor": 1693649,
-    "dias": 60,
-    "habilitado": false
-  },
-  {
-    "id": 74439272,
-    "cliente": "JOSE BERNABE PAEZ AVENDAÑO",
-    "Email": "E-Mail: mercadospaez@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59526",
-    "fecha": "23/10/2026",
-    "valor": 1261143,
-    "dias": 58,
-    "habilitado": false
   },
   {
     "id": 74439272,
