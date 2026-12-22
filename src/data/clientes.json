@@ -6623,6 +6623,14 @@
             "direccion": "CL 64 D 116 C 04 Villa Teresita",
             "vendedor": "ESTHER ANGELA SALAZAR MORA"
         }]
+    },
+    {
+        "id": 80376319,
+        "nombre": "GERMAN ABDON BELTRAN MARTIN",
+        "sucursales": [{
+            "direccion": "CR 110 68 C 64 San Antonio Engativa",
+            "vendedor": "ESTHER ANGELA SALAZAR MORA"
+        }]
     }
 
 ]
