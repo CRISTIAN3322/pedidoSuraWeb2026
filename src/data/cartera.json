@@ -13002,39 +13002,6 @@
     "habilitado": true
   },
   {
-    "id": 7124541,
-    "cliente": "MARCO TULIO LAITON PAEZ",
-    "Email": "E-Mail: supermercadolaviteltabio@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58930",
-    "fecha": "30/09/2026",
-    "valor": 3474453,
-    "dias": 81,
-    "habilitado": false
-  },
-  {
-    "id": 7124541,
-    "cliente": "MARCO TULIO LAITON PAEZ",
-    "Email": "E-Mail: supermercadolaviteltabio@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58931",
-    "fecha": "30/09/2026",
-    "valor": 604803,
-    "dias": 81,
-    "habilitado": false
-  },
-  {
-    "id": 7124541,
-    "cliente": "MARCO TULIO LAITON PAEZ",
-    "Email": "E-Mail: supermercadolaviteltabio@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58935",
-    "fecha": "30/09/2026",
-    "valor": 296643,
-    "dias": 81,
-    "habilitado": false
-  },
-  {
     "id": 1024554579,
     "cliente": "MARCYA JULIETH CASTILLO SANCHEZ",
     "Email": "E-Mail: 1024554579@recepciondefacturas.co",
