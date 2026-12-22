@@ -9933,17 +9933,6 @@
     "habilitado": true
   },
   {
-    "id": 79638311,
-    "cliente": "JAIRO ALONSO RIVEROS REY",
-    "Email": "E-Mail: jairoriveros54@hotmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 58938",
-    "fecha": "30/09/2026",
-    "valor": 4746741,
-    "dias": 81,
-    "habilitado": false
-  },
-  {
     "id": 1030582270,
     "cliente": "JAIRO ANDRES BENITO VELASQUEZ",
     "Email": "E-Mail: andres9010_07@hotmail.com",
@@ -10645,28 +10634,6 @@
     "fecha": "23/10/2026",
     "valor": 1261143,
     "dias": 58,
-    "habilitado": false
-  },
-  {
-    "id": 74439272,
-    "cliente": "JOSE BERNABE PAEZ AVENDAÑO",
-    "Email": "E-Mail: mercadospaez@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59881",
-    "fecha": "31/10/2026",
-    "valor": 2675353,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 74439272,
-    "cliente": "JOSE BERNABE PAEZ AVENDAÑO",
-    "Email": "E-Mail: mercadospaez@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59882",
-    "fecha": "31/10/2026",
-    "valor": 157592,
-    "dias": 50,
     "habilitado": false
   },
   {
@@ -16390,28 +16357,6 @@
     "habilitado": true
   },
   {
-    "id": 1193388979,
-    "cliente": "PEDRO NEL GONZALEZ CASTELLANOS",
-    "Email": "E-Mail: pedronel3112@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59413",
-    "fecha": "21/10/2026",
-    "valor": 691230,
-    "dias": 60,
-    "habilitado": false
-  },
-  {
-    "id": 1193388979,
-    "cliente": "PEDRO NEL GONZALEZ CASTELLANOS",
-    "Email": "E-Mail: pedronel3112@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59527",
-    "fecha": "23/10/2026",
-    "valor": 376117,
-    "dias": 58,
-    "habilitado": false
-  },
-  {
     "id": 902042409,
     "cliente": "PHD NATURA MARKET SAS",
     "Email": "E-Mail: naturamarketsas1@gmail.com",
@@ -19335,39 +19280,6 @@
     "fecha": "07/12/2026",
     "valor": 560529,
     "dias": 13,
-    "habilitado": true
-  },
-  {
-    "id": 1002682603,
-    "cliente": "YANIRA ROMERO SANCHEZ",
-    "Email": "E-Mail: mercadosanmartin06@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59781",
-    "fecha": "29/10/2026",
-    "valor": 7575311,
-    "dias": 52,
-    "habilitado": false
-  },
-  {
-    "id": 1002682603,
-    "cliente": "YANIRA ROMERO SANCHEZ",
-    "Email": "E-Mail: mercadosanmartin06@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 59782",
-    "fecha": "29/10/2026",
-    "valor": 4090349,
-    "dias": 52,
-    "habilitado": false
-  },
-  {
-    "id": 1002682603,
-    "cliente": "YANIRA ROMERO SANCHEZ",
-    "Email": "E-Mail: mercadosanmartin06@gmail.com",
-    "vendedor": "ANA SOFIA ROLDAN RIQUE",
-    "fac": "SURA 60319",
-    "fecha": "13/11/2026",
-    "valor": 4446000,
-    "dias": 37,
     "habilitado": true
   },
   {
