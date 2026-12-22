@@ -11543,17 +11543,6 @@
     "cliente": "JULIAN ALIRIO MORA CASTILLO",
     "Email": "E-Mail: morajulian94@gmail.com",
     "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
-    "fac": "SURA 59946",
-    "fecha": "04/11/2026",
-    "valor": 1580196,
-    "dias": 46,
-    "habilitado": false
-  },
-  {
-    "id": 1033769677,
-    "cliente": "JULIAN ALIRIO MORA CASTILLO",
-    "Email": "E-Mail: morajulian94@gmail.com",
-    "vendedor": "FRANCY JANETH HUERTAS MARTINEZ",
     "fac": "SURA 60552",
     "fecha": "23/11/2026",
     "valor": 997724,
@@ -17444,17 +17433,6 @@
     "valor": 1403514,
     "dias": 23,
     "habilitado": true
-  },
-  {
-    "id": 5766659,
-    "cliente": "SEGUNDO PARDO OJEDA",
-    "Email": "E-Mail: segundopardoojeda@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59082",
-    "fecha": "07/10/2026",
-    "valor": 515358,
-    "dias": 74,
-    "habilitado": false
   },
   {
     "id": 11410663,
