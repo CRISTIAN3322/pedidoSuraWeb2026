@@ -3733,28 +3733,6 @@
     "cliente": "DIEGO ALEJANDRO CASTRO CARDENAS",
     "Email": "E-Mail: diegocastro2080@gmail.com",
     "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59709",
-    "fecha": "27/10/2026",
-    "valor": 895919,
-    "dias": 54,
-    "habilitado": false
-  },
-  {
-    "id": 1020830109,
-    "cliente": "DIEGO ALEJANDRO CASTRO CARDENAS",
-    "Email": "E-Mail: diegocastro2080@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
-    "fac": "SURA 59909",
-    "fecha": "31/10/2026",
-    "valor": 522362,
-    "dias": 50,
-    "habilitado": false
-  },
-  {
-    "id": 1020830109,
-    "cliente": "DIEGO ALEJANDRO CASTRO CARDENAS",
-    "Email": "E-Mail: diegocastro2080@gmail.com",
-    "vendedor": "ESTHER ANGELA SALAZAR MORA",
     "fac": "SURA 60764",
     "fecha": "27/11/2026",
     "valor": 2078894,
@@ -19061,17 +19039,6 @@
     "valor": 1463891,
     "dias": 20,
     "habilitado": true
-  },
-  {
-    "id": 11410207,
-    "cliente": "WILLIAM GUTIERREZ PABON",
-    "Email": "E-Mail: wiliamgutierrez545@gmail.com",
-    "vendedor": "CLAUDIA YOJANA CORREDOR GONZALEZ",
-    "fac": "SURA 59566",
-    "fecha": "23/10/2026",
-    "valor": 2307387,
-    "dias": 58,
-    "habilitado": false
   },
   {
     "id": 1016079486,
