@@ -6395,17 +6395,6 @@
     "cliente": "GRUPO EMPRESARIAL PAEZ GONZALEZ S A S",
     "Email": "E-Mail: grupopagosas@gmail.com",
     "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
-    "fac": "SURA 59622",
-    "fecha": "26/10/2026",
-    "valor": 1066379,
-    "dias": 55,
-    "habilitado": false
-  },
-  {
-    "id": 901994614,
-    "cliente": "GRUPO EMPRESARIAL PAEZ GONZALEZ S A S",
-    "Email": "E-Mail: grupopagosas@gmail.com",
-    "vendedor": "MARIA ESTHER CABALLERO BENITEZ",
     "fac": "SURA 60453",
     "fecha": "20/11/2026",
     "valor": 849314,
@@ -17598,17 +17587,6 @@
     "valor": 1325901,
     "dias": 44,
     "habilitado": true
-  },
-  {
-    "id": 900430306,
-    "cliente": "SUPER COMPRAS SAS",
-    "Email": "E-Mail: facturaelectronica.supercompras@gmail.com",
-    "vendedor": "CONSUELO MUÑOZ",
-    "fac": "SURA 59867",
-    "fecha": "31/10/2026",
-    "valor": 2389586,
-    "dias": 50,
-    "habilitado": false
   },
   {
     "id": 900430306,
