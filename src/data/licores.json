@@ -1,0 +1,457 @@
+[
+  {
+    "id": 100,
+    "codigo": "JCC0007",
+    "nombre": "VINO IBAÑEZ VENDIMIA NOCTURNA - MERLOT SYRAH X 750 CJ X 12"
+  },
+  {
+    "id": 101,
+    "codigo": "JCC0009",
+    "nombre": "VINO PLAZA CASTILLA TINTO X 750 CJ X 6"
+  },
+  {
+    "id": 102,
+    "codigo": "JCC0011",
+    "nombre": "ACEITE IBAÑEZ VIRGEN EXTRA ORO PET X 250 GR CJ X 24"
+  },
+  {
+    "id": 103,
+    "codigo": "JCC0014",
+    "nombre": "ACEITE GRAN MESON CANOLA Y OLIVA VIRGEN EXTRA X 1000 ML CJ X 20 UND"
+  },
+  {
+    "id": 104,
+    "codigo": "JCC0015",
+    "nombre": "ACEITE CANOLIVA LITRO CJ X 20 UND"
+  },
+  {
+    "id": 105,
+    "codigo": "JCC0016",
+    "nombre": "VINO IBAÑEZ MEDITERRANEO TINTO"
+  },
+  {
+    "id": 106,
+    "codigo": "JCC0051",
+    "nombre": "VINO MEDITERRANEO EL COTO DE IBAÑEZ TINTO BOBAL - TEMPRANILLO X 750 CJ X 12"
+  },
+  {
+    "id": 107,
+    "codigo": "JCC0052",
+    "nombre": "VINO MEDITERRANEO SUPERIOR EL COTO DE IBAÑEZ BLANCO MACABEO X 750 CJ X 12"
+  },
+  {
+    "id": 108,
+    "codigo": "JCC0053",
+    "nombre": "VINO MEDITERRANEO SUPERIOR EL COTO DE IBAÑEZ ROSE BOBAL X 750 CJ X 12"
+  },
+  {
+    "id": 202,
+    "codigo": "JCR0001",
+    "nombre": "VINO DE MANZANA BURBUJEANTE CASA RHIN X 750 CJ X 12"
+  },
+  {
+    "id": 203,
+    "codigo": "JCR0002",
+    "nombre": "VINO DE DURAZNO BURBUJEANTE CASA RHIN X 750 CJ X 12"
+  },
+  {
+    "id": 204,
+    "codigo": "JCR0003",
+    "nombre": "VINO ESPUMOSO KATICH BLANCO X 750 CJ X 12"
+  },
+  {
+    "id": 205,
+    "codigo": "JCR0004",
+    "nombre": "VINO ESPUMOSO KATICH ROSADO X 750 CJ X 12"
+  },
+  {
+    "id": 206,
+    "codigo": "JCR0005",
+    "nombre": "APERITIVO VINICO MOSCATEL DE PASAS X 750 CJ X 12"
+  },
+  {
+    "id": 207,
+    "codigo": "JCR0007",
+    "nombre": "MOSCATEL GRAN DUCADO TINTO X 1000 IPACK"
+  },
+  {
+    "id": 208,
+    "codigo": "JCR0008",
+    "nombre": "CREMA DE WHISKY CASA DEL RHIN X 750 CJ X 12"
+  },
+  {
+    "id": 209,
+    "codigo": "JCR0011",
+    "nombre": "APERITIVO VINICO MOSCATEL DE PASAS GARRAFA X 1500 CJ X 6"
+  },
+  {
+    "id": 210,
+    "codigo": "JDL0001",
+    "nombre": "VINO GATO NEGRO CABERNET X 750 CJ X 12"
+  },
+  {
+    "id": 211,
+    "codigo": "JDL0002",
+    "nombre": "VINO GATO NEGRO MERLOT X 750 CJ X 12"
+  },
+  {
+    "id": 212,
+    "codigo": "JDL0003",
+    "nombre": "VINO GATO NEGRO BLANCO X 750 CJ X 12"
+  },
+  {
+    "id": 213,
+    "codigo": "JDL0004",
+    "nombre": "VINO GATO NEGRO MALBEC X 750 CJ X 12"
+  },
+  {
+    "id": 214,
+    "codigo": "JDL0005",
+    "nombre": "VINO GATO NEGRO CABERNET  X 375 ML"
+  },
+  {
+    "id": 215,
+    "codigo": "JDL0006",
+    "nombre": "TEQUILA JOSE CUERVO ESPECIAL SILVER X 750 CJ X 12"
+  },
+  {
+    "id": 216,
+    "codigo": "JDL0007",
+    "nombre": "TEQUILA JOSE CUERVO ESPECIAL REPOSADO X 750 CJ X 12 UND"
+  },
+  {
+    "id": 221,
+    "codigo": "JDL0029",
+    "nombre": "TEQUILA JOSE CUERVO REPOSADO X 375 CJ X 12"
+  },
+  {
+    "id": 222,
+    "codigo": "JDL4000",
+    "nombre": "AGUARDIENTE NECTAR CLUB VERDE 750 ML CJ X 12"
+  },
+  {
+    "id": 223,
+    "codigo": "JDL4005",
+    "nombre": "AGUARDIENTE NECTAR CLUB VERDE 375 ML CJ X 30"
+  },
+  {
+    "id": 224,
+    "codigo": "JDL4007",
+    "nombre": "AGUARDIENTE NECTAR CLUB VERDE 1000 TETRA ML CJ X 12"
+  },
+  {
+    "id": 225,
+    "codigo": "JDL4008",
+    "nombre": "AGUARDIENTE NECTAR CLUB VERDE 250 ML TETRA CJ X 24"
+  },
+  {
+    "id": 226,
+    "codigo": "JDL4026",
+    "nombre": "AGUARDIENTE NECTAR SUGAR FREE X 750ML CJ X 12"
+  },
+  {
+    "id": 227,
+    "codigo": "JDL4030",
+    "nombre": "AGUARDIENTE NECTAR TRADICIONAL 750 ML CJ X 12"
+  },
+  {
+    "id": 254,
+    "codigo": "JFW0002",
+    "nombre": "TEQUILA JIMADOR REPOSADO 700"
+  },
+  {
+    "id": 255,
+    "codigo": "JFW0003",
+    "nombre": "TEQUILA PATRON REPOSADO 700"
+  },
+  {
+    "id": 256,
+    "codigo": "JFW0004",
+    "nombre": "TEQUILA PATRON SILVER X 700"
+  },
+  {
+    "id": 257,
+    "codigo": "JFW0005",
+    "nombre": "VINO CASILLERO CABERNET SUAVINON X 750 CJ X 12"
+  },
+  {
+    "id": 258,
+    "codigo": "JFW0006",
+    "nombre": "VINO CASILLERO MERLOT X 750 CJ X 12"
+  },
+  {
+    "id": 259,
+    "codigo": "JFW0007",
+    "nombre": "VINO CASILLERO BLANCO SAUVIGNON X 750 CJ X 12"
+  },
+  {
+    "id": 260,
+    "codigo": "JFW0008",
+    "nombre": "VINO CASILLERO  ROSE X 750 CJ X 12"
+  },
+  {
+    "id": 261,
+    "codigo": "JFW0009",
+    "nombre": "VINO ESPUMOSO CHANDON  ROSE 750"
+  },
+  {
+    "id": 262,
+    "codigo": "JFW0011",
+    "nombre": "VINO ESPUMOSO CHANDON EXT.BRUT 750"
+  },
+  {
+    "id": 263,
+    "codigo": "JFW0012",
+    "nombre": "VINO FRONTERA CARMENERE X 750 CJ X 12"
+  },
+  {
+    "id": 264,
+    "codigo": "JFW0013",
+    "nombre": "VINO FRONTERA CABERNET SUAVINON X 750 CJ X 12"
+  },
+  {
+    "id": 265,
+    "codigo": "JFW0014",
+    "nombre": "VINO FRONTERA MERLOT X 750 CJ X 12"
+  },
+  {
+    "id": 266,
+    "codigo": "JFW0015",
+    "nombre": "VINO FRONTERA ROSE X 750 CJ X 12"
+  },
+  {
+    "id": 267,
+    "codigo": "JFW0016",
+    "nombre": "VINO FRONTERA SAUV. BLANCO X 750 CJ X 12"
+  },
+  {
+    "id": 268,
+    "codigo": "JFW0018",
+    "nombre": "WHISKY JACK DANIEL´S HONEY"
+  },
+  {
+    "id": 269,
+    "codigo": "JFW0020",
+    "nombre": "TEQUILA PATRON AÑEJO 700"
+  },
+  {
+    "id": 270,
+    "codigo": "JFW0022",
+    "nombre": "TEQUILA HERRADURA PLATA X 750"
+  },
+  {
+    "id": 271,
+    "codigo": "JFW0023",
+    "nombre": "WHISKY JACK DANIEL 'S APPLE"
+  },
+  {
+    "id": 272,
+    "codigo": "JFW0024",
+    "nombre": "JAGERMAISTER 700 ML CJ X 6 UND"
+  },
+  {
+    "id": 273,
+    "codigo": "JFW0025",
+    "nombre": "WHISKY MACALLAN 12 AÑOS DOBLE CASK 700"
+  },
+  {
+    "id": 274,
+    "codigo": "JFW0032",
+    "nombre": "TEQUILA JIMADOR BLANCO X 700 ML"
+  },
+  {
+    "id": 275,
+    "codigo": "JFW0033",
+    "nombre": "TEQUILA HERRADURA REPOSADO"
+  },
+  {
+    "id": 276,
+    "codigo": "JFW0037",
+    "nombre": "TEQUILA HERRADURA AÑEJO X 750"
+  },
+  {
+    "id": 277,
+    "codigo": "JFW0039",
+    "nombre": "WHISKY JACK DANIEL´S N° 7 X 375 CJ X 24"
+  },
+  {
+    "id": 278,
+    "codigo": "JFW0040",
+    "nombre": "WHISKY JACK DANIEL´S HONEY X 375 CJ X 24"
+  },
+  {
+    "id": 279,
+    "codigo": "JFW0041",
+    "nombre": "VINO CASILLERO CARMENERE X 750 CJ X 12"
+  },
+  {
+    "id": 280,
+    "codigo": "JFW0057",
+    "nombre": "VINO CASILLERO CHARDONNAY 750"
+  },
+  {
+    "id": 281,
+    "codigo": "JFW0073",
+    "nombre": "RON BACARDI ZOMBIE X 750 CJ X 12"
+  },
+  {
+    "id": 282,
+    "codigo": "JFW0074",
+    "nombre": "RON BACARDI MOJITO X 750 CJ X 12 UND"
+  },
+  {
+    "id": 283,
+    "codigo": "JFW0075",
+    "nombre": "RON BACARDI LIMON X 700 CJ X 12 UND"
+  },
+  {
+    "id": 284,
+    "codigo": "JFW0076",
+    "nombre": "RON BACARDI LIMON X 375 CJ X 24 UND"
+  },
+  {
+    "id": 285,
+    "codigo": "JFW0077",
+    "nombre": "RON BACARDI AÑEJO X 750 CJ X 12 UND"
+  },
+  {
+    "id": 286,
+    "codigo": "JFW0078",
+    "nombre": "RON BACARDI SUPERIOR CARTA BLANCA X 750 CJ X 12"
+  },
+  {
+    "id": 287,
+    "codigo": "JFW0079",
+    "nombre": "WHISKY WILLIAM LAWSON´S X 700 CJ X 12"
+  },
+  {
+    "id": 288,
+    "codigo": "JFW0089",
+    "nombre": "BULLDOG GIN 750"
+  },
+  {
+    "id": 289,
+    "codigo": "JFW0090",
+    "nombre": "GINEGRA BOMBAY SAPPHIRE X 500 ML"
+  },
+  {
+    "id": 290,
+    "codigo": "JFW0091",
+    "nombre": "GINEBRA BOMBAY SAPPHIRE X 700 ML"
+  },
+  {
+    "id": 291,
+    "codigo": "JFW0103",
+    "nombre": "WHISKY JACK DANIEL´S FIRE"
+  },
+  {
+    "id": 292,
+    "codigo": "JFW0107",
+    "nombre": "WHISKY JACK DANIEL´S N° 7"
+  },
+  {
+    "id": 293,
+    "codigo": "JFW0114",
+    "nombre": "RON BACARDI MANDARINA 700 ML CJ X 12"
+  },
+  {
+    "id": 294,
+    "codigo": "JFW0117",
+    "nombre": "RON BACARDI BAHAMA MAMA 750 ML CJ X 12"
+  },
+  {
+    "id": 295,
+    "codigo": "JFW0126",
+    "nombre": "RON BACARDI HURRACANE X 750 CJ X 12"
+  },
+  {
+    "id": 296,
+    "codigo": "JFW0127",
+    "nombre": "WHISKY GRANTS TRIPLE WOOD X 350 CJ X 24"
+  },
+  {
+    "id": 297,
+    "codigo": "JFW0128",
+    "nombre": "WHISKY GRANTS TRIPLE WOOD X 700 CJ X 12"
+  },
+  {
+    "id": 298,
+    "codigo": "JFW0129",
+    "nombre": "WHISKY GRANTS TRIPLE WOOD X 1000 ML CJ X 12"
+  },
+  {
+    "id": 299,
+    "codigo": "JFW0130",
+    "nombre": "WHISKY KING OF QUEENS 750 ML CJ X 12"
+  },
+  {
+    "id": 520,
+    "codigo": "JPV0001",
+    "nombre": "CREMA DE WHISKY CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 521,
+    "codigo": "JPV0002",
+    "nombre": "LICOR DE MARACUYA CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 522,
+    "codigo": "JPV0003",
+    "nombre": "VINO TINTO CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 523,
+    "codigo": "JPV0004",
+    "nombre": "GASIFICADO ROSADO CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 524,
+    "codigo": "JPV0005",
+    "nombre": "GASIFICADO BLANCO CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 525,
+    "codigo": "JPV0006",
+    "nombre": "VINO DE MANZANA CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 526,
+    "codigo": "JPV0007",
+    "nombre": "VINO MOSCATEL CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 527,
+    "codigo": "JPV0008",
+    "nombre": "VINO DE CEREZA CELEBRACION X 750 CJ X 12"
+  },
+  {
+    "id": 528,
+    "codigo": "JPV0009",
+    "nombre": "VINO TINTO CELEBRACION X 1500 ML CJ X 6"
+  },
+  {
+    "id": 557,
+    "codigo": "JSA0001",
+    "nombre": "PIÑA COLADA MAUI X 700 ML CJ X 12"
+  },
+  {
+    "id": 558,
+    "codigo": "JSA0002",
+    "nombre": "SABAJON APOLO SABOR A BRANDY X 700 ML CJ X 12"
+  },
+  {
+    "id": 559,
+    "codigo": "JSA0003",
+    "nombre": "SABAJON APOLO SABOR A VAINILLA X 700 ML CJ X 12"
+  },
+  {
+    "id": 560,
+    "codigo": "JSA0004",
+    "nombre": "PIÑA COLADA TAHITI X 700 ML CJ X 12"
+  },
+  {
+    "id": 561,
+    "codigo": "JSA0005",
+    "nombre": "CREMA DE CAFÉ SAN MARINO X 700 CJ X 12"
+  }
+]
